@@ -1,5 +1,68 @@
 [
   {
+    "title": "张炜接受南都专访：流量主义是艺术与思想的“套现”主义",
+    "summary": "茅奖得主张炜访谈：流量主义是艺术思想的套现，AI 写作是机械拼凑，文学须守住个体诗与思的不可替代性。",
+    "url": "https://www.bestblogs.dev/article/51f30cb1f5?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / wansongpu.cn",
+    "topic": "生活文化",
+    "date": "2026-11-29",
+    "badge": "featured"
+  },
+  {
+    "title": "生生美学与当代美育建构",
+    "summary": "山东大学终身教授曾繁仁系统阐释“生生美学”核心精神，论证美育作为德智体劳中介在 AI 时代对抗工具理性异化、重建人完整性的关键地位，并提出从师资留存、课程形象化到生态校园建设的落地路径。",
+    "url": "https://www.bestblogs.dev/article/9479ff9c5d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 道家道教与美学",
+    "topic": "生活文化",
+    "date": "2026-11-29",
+    "badge": "tooling"
+  },
+  {
+    "title": "蓄水池无水、供水站落灰……多地农村饮水工程建成后却成“摆设”？总台曝光饮水工程糊涂账→",
+    "summary": "总台《财经调查》曝光多地农村饮水安全工程及供排水一体化项目建成后长期闲置荒废、形同“摆设”，村民仍面临吃水难、水质堪忧等问题，相关职能部门则互相推诿、给出四种不同答复。",
+    "url": "https://www.bestblogs.dev/article/9d238d1b92?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 央广网",
+    "topic": "媒体资讯",
+    "date": "2026-11-29",
+    "badge": "featured"
+  },
+  {
+    "title": "总台独家调查！丹水河气味刺鼻，鱼虾成片死亡！记者取样遭阻拦",
+    "summary": "央视新闻独家调查曝光湖北公安县丹水河严重污染事件，揭露化工企业偷排高浓度甲苯与氨氮废水，并指出当地环保部门存在不作为和以“安宁日”名义阻碍监督的问题。",
+    "url": "https://www.bestblogs.dev/article/1c16e9cfd3?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 央视新闻",
+    "topic": "媒体资讯",
+    "date": "2026-11-29",
+    "badge": "featured"
+  },
+  {
+    "title": "爆仓的“AI 股神”写了一封 167 页的长信：信仰不变，向天再借一年",
+    "summary": "AI 股神利奥波德·阿申布伦纳在 167 页股东信中预测，AI 将通过递归自我改进加速研发，2027 年或迎来三年进步，前沿实验室收入将突破万亿美元，传统科技巨头如英伟达可能被淘汰。",
+    "url": "https://www.bestblogs.dev/article/78b136d3f5?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 腾讯科技",
+    "topic": "人工智能",
+    "date": "2026-11-29",
+    "badge": "featured"
+  },
+  {
+    "title": "“复活”毛孩子",
+    "summary": "南方周末记者通过深度报道，探讨了在宠物老龄化和 AI 大模型快速迭代背景下，年轻人借助全息投影、桌面宠物、AI 对话小程序等“赛博复活”方式寄托对离世宠物的哀思，并剖析了数字陪伴与真实生命体验之间的深刻边界。",
+    "url": "https://www.bestblogs.dev/article/5621827176?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 南方周末",
+    "topic": "媒体资讯",
+    "date": "2026-11-29",
+    "badge": "model"
+  },
+  {
+    "title": "“药神”原型宣布尝试停药：曾经的“不治之症”何以变成慢性病？",
+    "summary": "电影《我不是药神》原型陆勇服药 24 年后宣布尝试停药，折射出慢性粒细胞白血病从「不治之症」经靶向药迭代、医保谈判降价、监测体系建立，转变为可长期管理慢性病的完整历程。",
+    "url": "https://www.bestblogs.dev/article/18b5001db4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 三联生活周刊",
+    "topic": "生活文化",
+    "date": "2026-11-29",
+    "badge": "featured"
+  },
+  {
     "title": "对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展",
     "summary": "蔚来创始人李斌以交响乐比喻智能电动汽车工业的多元化技术节奏与规模效应挑战，阐述了软件更新频率、跨产品复用、AI 资源竞争以及品牌差异化策略，展望纯电渗透率达 90%的中国新能源汽车未来。",
     "url": "https://www.bestblogs.dev/article/84c1a862ca?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
@@ -7,68 +70,5 @@
     "topic": "媒体资讯",
     "date": "2026-11-28",
     "badge": "featured"
-  },
-  {
-    "title": "MiniMax Research：重新思考软件保护的新范式",
-    "summary": "MiniMax 研究团队评估了最新模型的逆向工程能力，发现其能自动化克隆复杂软件并破解虚拟化保护，对传统软件知识产权保护体系提出严峻挑战。",
-    "url": "https://www.bestblogs.dev/article/9f8569b726?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / MiniMax 稀宇科技",
-    "topic": "人工智能",
-    "date": "2026-11-28",
-    "badge": "model"
-  },
-  {
-    "title": "后 AI 时代最重要的问题",
-    "summary": "本文从 AI 对人类劳动的深度颠覆出发，探讨当 AI 取代绝大多数脑力劳动后，人类价值重构的根本问题及其社会政治启示。",
-    "url": "https://www.bestblogs.dev/article/a565877f0c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 虎嗅APP",
-    "topic": "媒体资讯",
-    "date": "2026-11-28",
-    "badge": "featured"
-  },
-  {
-    "title": "Manus 联创张涛北大复盘：为何 Agent 时代免费补贴必死？",
-    "summary": "Manus 联创始人张涛在北京大学课堂上复盘了公司商业化路径、产品策略及技术决策，揭示了 Agent 时代免费补贴的致命陷阱、面向非技术用户的产品设计哲学，以及对 AI 应用爆发时间节点的洞察。",
-    "url": "https://www.bestblogs.dev/article/50b4492c84?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / AI前线",
-    "topic": "人工智能",
-    "date": "2026-11-28",
-    "badge": "agent"
-  },
-  {
-    "title": "负债螺旋：一群年轻人的被困与上岸",
-    "summary": "南方周末记者通过采访学者、业内人士及多位负债青年，深度剖析了数字化信贷普及下年轻人陷入“负债螺旋”的成因、传导机制与“上岸”困境。",
-    "url": "https://www.bestblogs.dev/article/3efdc06e64?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 南方周末",
-    "topic": "媒体资讯",
-    "date": "2026-11-28",
-    "badge": "featured"
-  },
-  {
-    "title": "一个厂三代女孩，挖出了家族里最隐秘的往事",
-    "summary": "本文通过对「厂三代」学者舒安及其口述历史著作《木头换来的人》的访谈，深入探讨了闽北国营木材厂从兴盛到下岗潮的群体记忆、代际传承以及大时代下小人物的韧性。",
-    "url": "https://www.bestblogs.dev/article/4a022e88b8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 新周刊",
-    "topic": "生活文化",
-    "date": "2026-11-28",
-    "badge": "featured"
-  },
-  {
-    "title": "美团电话会：王兴复盘美团优选“重大错误” ，外卖竞争迎来拐点、四季度 UE 将明显改善，明年 AI 资本开支将下降",
-    "summary": "美团 Q3 电话会释放三大信号：外卖竞争趋于理性、UE 将明显改善；王兴承认美团优选犯下重大错误，将加强扩张纪律；AI 资本开支明年预计下降。",
-    "url": "https://www.bestblogs.dev/article/0b4f6b756e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 卜淑情",
-    "topic": "商业科技",
-    "date": "2026-11-27",
-    "badge": "featured"
-  },
-  {
-    "title": "从模仿到自我纠错：Keeta 客服模型的 RSI 实践",
-    "summary": "文章介绍了美团客服场景下的 CARE 方案，通过递归自我改进（RSI）实现模型从上线服务到巡检找错、归因定责、构造修复、在线自蒸馏的闭环迭代，最终将 31B 模型的 Bad Case 率从 6.42%降至 1.97%以下，显著提升用户满意度。",
-    "url": "https://www.bestblogs.dev/article/1274b14562?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 美团 · 技术团队",
-    "topic": "人工智能",
-    "date": "2026-11-27",
-    "badge": "model"
   }
 ]
