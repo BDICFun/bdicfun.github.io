@@ -1,74 +1,74 @@
 [
   {
-    "title": "张炜接受南都专访：流量主义是艺术与思想的“套现”主义",
-    "summary": "茅奖得主张炜访谈：流量主义是艺术思想的套现，AI 写作是机械拼凑，文学须守住个体诗与思的不可替代性。",
-    "url": "https://www.bestblogs.dev/article/51f30cb1f5?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / wansongpu.cn",
-    "topic": "生活文化",
-    "date": "2026-11-29",
-    "badge": "featured"
-  },
-  {
-    "title": "生生美学与当代美育建构",
-    "summary": "山东大学终身教授曾繁仁系统阐释“生生美学”核心精神，论证美育作为德智体劳中介在 AI 时代对抗工具理性异化、重建人完整性的关键地位，并提出从师资留存、课程形象化到生态校园建设的落地路径。",
-    "url": "https://www.bestblogs.dev/article/9479ff9c5d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 道家道教与美学",
-    "topic": "生活文化",
-    "date": "2026-11-29",
-    "badge": "tooling"
-  },
-  {
-    "title": "蓄水池无水、供水站落灰……多地农村饮水工程建成后却成“摆设”？总台曝光饮水工程糊涂账→",
-    "summary": "总台《财经调查》曝光多地农村饮水安全工程及供排水一体化项目建成后长期闲置荒废、形同“摆设”，村民仍面临吃水难、水质堪忧等问题，相关职能部门则互相推诿、给出四种不同答复。",
-    "url": "https://www.bestblogs.dev/article/9d238d1b92?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 央广网",
-    "topic": "媒体资讯",
-    "date": "2026-11-29",
-    "badge": "featured"
-  },
-  {
-    "title": "总台独家调查！丹水河气味刺鼻，鱼虾成片死亡！记者取样遭阻拦",
-    "summary": "央视新闻独家调查曝光湖北公安县丹水河严重污染事件，揭露化工企业偷排高浓度甲苯与氨氮废水，并指出当地环保部门存在不作为和以“安宁日”名义阻碍监督的问题。",
-    "url": "https://www.bestblogs.dev/article/1c16e9cfd3?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 央视新闻",
-    "topic": "媒体资讯",
-    "date": "2026-11-29",
-    "badge": "featured"
-  },
-  {
-    "title": "爆仓的“AI 股神”写了一封 167 页的长信：信仰不变，向天再借一年",
-    "summary": "AI 股神利奥波德·阿申布伦纳在 167 页股东信中预测，AI 将通过递归自我改进加速研发，2027 年或迎来三年进步，前沿实验室收入将突破万亿美元，传统科技巨头如英伟达可能被淘汰。",
-    "url": "https://www.bestblogs.dev/article/78b136d3f5?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 腾讯科技",
+    "title": "投 500 万美元换 1000 万 ARR，联创却说“工具产品绝对不赚钱”?",
+    "summary": "本文通过四家垂直 AI 创业公司的案例，揭示企业 AI 落地的核心障碍与盈利路径：通用大模型在垂直领域面临数据、记忆、因果等硬性门槛，唯有通过「数据护城河」和「智能黑洞」构建竞争壁垒，才能实现从「导流工具」到「产业级解决方案」的商业化突破。",
+    "url": "https://www.bestblogs.dev/article/e220d44586?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 非凡产研",
     "topic": "人工智能",
-    "date": "2026-11-29",
-    "badge": "featured"
-  },
-  {
-    "title": "“复活”毛孩子",
-    "summary": "南方周末记者通过深度报道，探讨了在宠物老龄化和 AI 大模型快速迭代背景下，年轻人借助全息投影、桌面宠物、AI 对话小程序等“赛博复活”方式寄托对离世宠物的哀思，并剖析了数字陪伴与真实生命体验之间的深刻边界。",
-    "url": "https://www.bestblogs.dev/article/5621827176?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 南方周末",
-    "topic": "媒体资讯",
-    "date": "2026-11-29",
+    "date": "2026-12-01",
     "badge": "model"
   },
   {
-    "title": "“药神”原型宣布尝试停药：曾经的“不治之症”何以变成慢性病？",
-    "summary": "电影《我不是药神》原型陆勇服药 24 年后宣布尝试停药，折射出慢性粒细胞白血病从「不治之症」经靶向药迭代、医保谈判降价、监测体系建立，转变为可长期管理慢性病的完整历程。",
-    "url": "https://www.bestblogs.dev/article/18b5001db4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 三联生活周刊",
+    "title": "Serverless Harness：日 2000 万任务的 Qoder 云端托管智能体架构跃迁",
+    "summary": "本文通过拆解 Agent 编排、会话状态和沙箱的 Serverless 架构，详解如何在日均 2000 万任务规模下实现会话启动 P99<500ms、沙箱成本降至常驻模式 1%，并通过流式事件分流、动态队列和持久化策略解决高并发瓶颈，最终显著提升任务成功率和端到端评分。",
+    "url": "https://www.bestblogs.dev/article/39c2e342e7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 阿里技术",
+    "topic": "软件编程",
+    "date": "2026-12-01",
+    "badge": "agent"
+  },
+  {
+    "title": "优化器优化优化器：字节 Creative AI 自主研究 Agent 获 Kaggle 金牌",
+    "summary": "字节 Creative AI 团队的自主研究 Agent 在 RSNA Knee Abnormality Detection 竞赛中取得金牌（前 0.3%），展示了递归自我改进（RSI）框架如何通过内外层优化器实现从框架改进到算法创新的闭环自动化研究。",
+    "url": "https://www.bestblogs.dev/article/d87518ece6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 字节跳动技术团队",
+    "topic": "软件编程",
+    "date": "2026-12-01",
+    "badge": "agent"
+  },
+  {
+    "title": "HyBioBench 发布：面向真实生命科学研究的智能体评测基准",
+    "summary": "腾讯混元发布 HyBioBench，首个面向真实生命科学研究的智能体评测基准，包含 19 道来源于实验室科研的多模态任务，评估 7 个模型在端到端科研与专项评测中的科研能力。",
+    "url": "https://www.bestblogs.dev/article/33e7627b88?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 腾讯混元",
+    "topic": "人工智能",
+    "date": "2026-12-01",
+    "badge": "model"
+  },
+  {
+    "title": "走出 IDE 窗口，JetBrains 把代码智能交给 Agent",
+    "summary": "JetBrains 推出 Air，围绕 Agentic Development 重新定义开发环境，强调 IDE 的核心价值在于帮助开发者理解、验证并掌控软件，而非单纯写代码。",
+    "url": "https://www.bestblogs.dev/article/914baecd33?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / InfoQ 中文",
+    "topic": "软件编程",
+    "date": "2026-12-01",
+    "badge": "agent"
+  },
+  {
+    "title": "阶跃 Step 5 发布，重新审视“思考”的成本",
+    "summary": "阶跃星辰发布 Step 5 模型，聚焦 Agentic 任务，通过递归自我改进和 Token 效率优化，显著提升智能水平与执行效率，推动 AI 从聊天向自主工作转型。",
+    "url": "https://www.bestblogs.dev/article/9b8c0a28e0?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 腾讯科技",
+    "topic": "人工智能",
+    "date": "2026-12-01",
+    "badge": "agent"
+  },
+  {
+    "title": "北京中产去河北县城，花 100 万买别墅过周末",
+    "summary": "文章聚焦于部分北京中产阶层在环京楼市下行期选择赴河北固安花百万买别墅过周末的现象，剖析了他们从「投资买房」向「消费生活」的心态转变与真实生存状态。",
+    "url": "https://www.bestblogs.dev/article/98c24aea99?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 人物",
     "topic": "生活文化",
-    "date": "2026-11-29",
+    "date": "2026-12-01",
     "badge": "featured"
   },
   {
-    "title": "对话蔚来李斌：传统汽车工业是打鼓，智能电动汽车工业是交响乐丨广州车展",
-    "summary": "蔚来创始人李斌以交响乐比喻智能电动汽车工业的多元化技术节奏与规模效应挑战，阐述了软件更新频率、跨产品复用、AI 资源竞争以及品牌差异化策略，展望纯电渗透率达 90%的中国新能源汽车未来。",
-    "url": "https://www.bestblogs.dev/article/84c1a862ca?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 刘学文",
-    "topic": "媒体资讯",
-    "date": "2026-11-28",
-    "badge": "featured"
+    "title": "年底绩效取数分析 4 小时缩到 1 小时：靠一套自检验 Agent Loop",
+    "summary": "文章介绍了作者通过构建 Agent Loop 循环系统，将年底绩效数据取数时间从 4 小时缩短到 1 小时的实践方法，包括口径 Loop 和验证 Loop 的设计与实现。",
+    "url": "https://www.bestblogs.dev/article/60137bc8d7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 腾讯云开发者",
+    "topic": "软件编程",
+    "date": "2026-12-01",
+    "badge": "agent"
   }
 ]
