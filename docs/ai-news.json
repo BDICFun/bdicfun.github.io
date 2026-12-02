@@ -1,5 +1,59 @@
 [
   {
+    "title": "巴菲特没写过一个方程，凭什么复杂系统科学反倒能解释他？",
+    "summary": "本文通过复杂系统科学视角解读巴菲特的价值投资哲学，阐释了市场涌现、肥尾分布、路径依赖、复利正反馈及组织韧性等机制，同时指出这些解释的边界与局限。",
+    "url": "https://www.bestblogs.dev/article/602bd57cee?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 集智俱乐部",
+    "topic": "商业科技",
+    "date": "2026-12-02",
+    "badge": "featured"
+  },
+  {
+    "title": "从云计算到 AI：如何建造下一个时代？｜独家对话亚马逊 CTO Werner Vogels",
+    "summary": "亚马逊 CTO Weter Vogels 在硅谷 101 独家对话中，回顾了云计算二十年发展历程，阐述了 AWS 如何从电商支撑需求演变为 AI 算力核心枢纽，并探讨了 AI 时代技术哲学、成本权衡与工程师角色的未来。",
+    "url": "https://www.bestblogs.dev/article/d7e2313686?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 硅谷101",
+    "topic": "商业科技",
+    "date": "2026-12-02",
+    "badge": "featured"
+  },
+  {
+    "title": "AI 知识库自进化实践：从对话轨迹到领域资产",
+    "summary": "文章介绍了淘宝直播互动团队构建 LiveX Wiki 知识库，通过收集人机对话轨迹识别摩擦点，自动化提炼知识缺口，形成「摩擦→知识→PR→合入→自进化」闭环，显著降低 AI 研发中的人工介入次数。",
+    "url": "https://www.bestblogs.dev/article/9d1ff95ca8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 阿里云开发者",
+    "topic": "软件编程",
+    "date": "2026-12-02",
+    "badge": "tooling"
+  },
+  {
+    "title": "“股神”巴菲特谢幕 从 11 岁买股票到万亿美元商业帝国 - 经济观察网 － 专业财经新闻网站",
+    "summary": "本文追溯了沃伦·巴菲特从 11 岁首次购股到掌舵伯克希尔近 60 年间的投资历程，解析其价值投资哲学如何从“买便宜”转向“买优秀”，并探讨其对现代资本配置与企业长期主义的深远影响。",
+    "url": "https://www.bestblogs.dev/article/55ad9016f0?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 经济观察网",
+    "topic": "投资财经",
+    "date": "2026-12-02",
+    "badge": "featured"
+  },
+  {
+    "title": "一文读懂 Agent Harness",
+    "summary": "本文系统性地解析了 Agent Harness 的架构全貌，涵盖本地 Agent 和云端 Agent 的核心模块、选择原则及快速开发方法，为开发者提供构建高效 Agent 的完整指南。",
+    "url": "https://www.bestblogs.dev/article/166ca53c51?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 腾讯云开发者",
+    "topic": "软件编程",
+    "date": "2026-12-02",
+    "badge": "agent"
+  },
+  {
+    "title": "习近平同朝鲜劳动党总书记、国务委员长金正恩会谈",
+    "summary": "习近平同金正恩会谈，强调中朝关系新时代升华，推动经贸合作与跨境基础设施建设，彰显两党在治党治国方面的互鉴与合作。",
+    "url": "https://www.bestblogs.dev/article/efea2a21c6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 央视网",
+    "topic": "媒体资讯",
+    "date": "2026-12-01",
+    "badge": "featured"
+  },
+  {
     "title": "投 500 万美元换 1000 万 ARR，联创却说“工具产品绝对不赚钱”?",
     "summary": "本文通过四家垂直 AI 创业公司的案例，揭示企业 AI 落地的核心障碍与盈利路径：通用大模型在垂直领域面临数据、记忆、因果等硬性门槛，唯有通过「数据护城河」和「智能黑洞」构建竞争壁垒，才能实现从「导流工具」到「产业级解决方案」的商业化突破。",
     "url": "https://www.bestblogs.dev/article/e220d44586?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
@@ -13,60 +67,6 @@
     "summary": "本文通过拆解 Agent 编排、会话状态和沙箱的 Serverless 架构，详解如何在日均 2000 万任务规模下实现会话启动 P99<500ms、沙箱成本降至常驻模式 1%，并通过流式事件分流、动态队列和持久化策略解决高并发瓶颈，最终显著提升任务成功率和端到端评分。",
     "url": "https://www.bestblogs.dev/article/39c2e342e7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
     "source": "BestBlogs / 阿里技术",
-    "topic": "软件编程",
-    "date": "2026-12-01",
-    "badge": "agent"
-  },
-  {
-    "title": "优化器优化优化器：字节 Creative AI 自主研究 Agent 获 Kaggle 金牌",
-    "summary": "字节 Creative AI 团队的自主研究 Agent 在 RSNA Knee Abnormality Detection 竞赛中取得金牌（前 0.3%），展示了递归自我改进（RSI）框架如何通过内外层优化器实现从框架改进到算法创新的闭环自动化研究。",
-    "url": "https://www.bestblogs.dev/article/d87518ece6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 字节跳动技术团队",
-    "topic": "软件编程",
-    "date": "2026-12-01",
-    "badge": "agent"
-  },
-  {
-    "title": "HyBioBench 发布：面向真实生命科学研究的智能体评测基准",
-    "summary": "腾讯混元发布 HyBioBench，首个面向真实生命科学研究的智能体评测基准，包含 19 道来源于实验室科研的多模态任务，评估 7 个模型在端到端科研与专项评测中的科研能力。",
-    "url": "https://www.bestblogs.dev/article/33e7627b88?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 腾讯混元",
-    "topic": "人工智能",
-    "date": "2026-12-01",
-    "badge": "model"
-  },
-  {
-    "title": "走出 IDE 窗口，JetBrains 把代码智能交给 Agent",
-    "summary": "JetBrains 推出 Air，围绕 Agentic Development 重新定义开发环境，强调 IDE 的核心价值在于帮助开发者理解、验证并掌控软件，而非单纯写代码。",
-    "url": "https://www.bestblogs.dev/article/914baecd33?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / InfoQ 中文",
-    "topic": "软件编程",
-    "date": "2026-12-01",
-    "badge": "agent"
-  },
-  {
-    "title": "阶跃 Step 5 发布，重新审视“思考”的成本",
-    "summary": "阶跃星辰发布 Step 5 模型，聚焦 Agentic 任务，通过递归自我改进和 Token 效率优化，显著提升智能水平与执行效率，推动 AI 从聊天向自主工作转型。",
-    "url": "https://www.bestblogs.dev/article/9b8c0a28e0?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 腾讯科技",
-    "topic": "人工智能",
-    "date": "2026-12-01",
-    "badge": "agent"
-  },
-  {
-    "title": "北京中产去河北县城，花 100 万买别墅过周末",
-    "summary": "文章聚焦于部分北京中产阶层在环京楼市下行期选择赴河北固安花百万买别墅过周末的现象，剖析了他们从「投资买房」向「消费生活」的心态转变与真实生存状态。",
-    "url": "https://www.bestblogs.dev/article/98c24aea99?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 人物",
-    "topic": "生活文化",
-    "date": "2026-12-01",
-    "badge": "featured"
-  },
-  {
-    "title": "年底绩效取数分析 4 小时缩到 1 小时：靠一套自检验 Agent Loop",
-    "summary": "文章介绍了作者通过构建 Agent Loop 循环系统，将年底绩效数据取数时间从 4 小时缩短到 1 小时的实践方法，包括口径 Loop 和验证 Loop 的设计与实现。",
-    "url": "https://www.bestblogs.dev/article/60137bc8d7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 腾讯云开发者",
     "topic": "软件编程",
     "date": "2026-12-01",
     "badge": "agent"
