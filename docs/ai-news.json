@@ -1,74 +1,74 @@
 [
   {
-    "title": "巴菲特没写过一个方程，凭什么复杂系统科学反倒能解释他？",
-    "summary": "本文通过复杂系统科学视角解读巴菲特的价值投资哲学，阐释了市场涌现、肥尾分布、路径依赖、复利正反馈及组织韧性等机制，同时指出这些解释的边界与局限。",
-    "url": "https://www.bestblogs.dev/article/602bd57cee?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 集智俱乐部",
-    "topic": "商业科技",
-    "date": "2026-12-02",
-    "badge": "featured"
-  },
-  {
-    "title": "从云计算到 AI：如何建造下一个时代？｜独家对话亚马逊 CTO Werner Vogels",
-    "summary": "亚马逊 CTO Weter Vogels 在硅谷 101 独家对话中，回顾了云计算二十年发展历程，阐述了 AWS 如何从电商支撑需求演变为 AI 算力核心枢纽，并探讨了 AI 时代技术哲学、成本权衡与工程师角色的未来。",
-    "url": "https://www.bestblogs.dev/article/d7e2313686?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 硅谷101",
-    "topic": "商业科技",
-    "date": "2026-12-02",
-    "badge": "featured"
-  },
-  {
-    "title": "AI 知识库自进化实践：从对话轨迹到领域资产",
-    "summary": "文章介绍了淘宝直播互动团队构建 LiveX Wiki 知识库，通过收集人机对话轨迹识别摩擦点，自动化提炼知识缺口，形成「摩擦→知识→PR→合入→自进化」闭环，显著降低 AI 研发中的人工介入次数。",
-    "url": "https://www.bestblogs.dev/article/9d1ff95ca8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 阿里云开发者",
-    "topic": "软件编程",
-    "date": "2026-12-02",
-    "badge": "tooling"
-  },
-  {
-    "title": "“股神”巴菲特谢幕 从 11 岁买股票到万亿美元商业帝国 - 经济观察网 － 专业财经新闻网站",
-    "summary": "本文追溯了沃伦·巴菲特从 11 岁首次购股到掌舵伯克希尔近 60 年间的投资历程，解析其价值投资哲学如何从“买便宜”转向“买优秀”，并探讨其对现代资本配置与企业长期主义的深远影响。",
-    "url": "https://www.bestblogs.dev/article/55ad9016f0?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 经济观察网",
-    "topic": "投资财经",
-    "date": "2026-12-02",
-    "badge": "featured"
-  },
-  {
-    "title": "一文读懂 Agent Harness",
-    "summary": "本文系统性地解析了 Agent Harness 的架构全貌，涵盖本地 Agent 和云端 Agent 的核心模块、选择原则及快速开发方法，为开发者提供构建高效 Agent 的完整指南。",
-    "url": "https://www.bestblogs.dev/article/166ca53c51?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 腾讯云开发者",
-    "topic": "软件编程",
-    "date": "2026-12-02",
+    "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
+    "summary": "文章介绍了美团 AIDE 数据研发 Agent 的实践，通过人机协同、规范配置和知识沉淀，实现从需求澄清到可信交付的全流程自动化，显著提升数据开发效率和交付质量。",
+    "url": "https://www.bestblogs.dev/article/d42f9029f5?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 美团 · 技术团队",
+    "topic": "人工智能",
+    "date": "2026-12-03",
     "badge": "agent"
   },
   {
-    "title": "习近平同朝鲜劳动党总书记、国务委员长金正恩会谈",
-    "summary": "习近平同金正恩会谈，强调中朝关系新时代升华，推动经贸合作与跨境基础设施建设，彰显两党在治党治国方面的互鉴与合作。",
-    "url": "https://www.bestblogs.dev/article/efea2a21c6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 央视网",
-    "topic": "媒体资讯",
-    "date": "2026-12-01",
-    "badge": "featured"
-  },
-  {
-    "title": "投 500 万美元换 1000 万 ARR，联创却说“工具产品绝对不赚钱”?",
-    "summary": "本文通过四家垂直 AI 创业公司的案例，揭示企业 AI 落地的核心障碍与盈利路径：通用大模型在垂直领域面临数据、记忆、因果等硬性门槛，唯有通过「数据护城河」和「智能黑洞」构建竞争壁垒，才能实现从「导流工具」到「产业级解决方案」的商业化突破。",
-    "url": "https://www.bestblogs.dev/article/e220d44586?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 非凡产研",
+    "title": "MiniMax M4: 算力约束下的智能前沿",
+    "summary": "MiniMax 发布 M4 模型，2.74 万亿参数、单 Token 激活 660 亿、支持百万 Token 上下文，凭借 MSA2 和 MFlashKV 技术实现算力高效利用，在 RSI、密码学、浏览器等领域展现前沿能力。",
+    "url": "https://www.bestblogs.dev/article/3371f2c9a6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / MiniMax 稀宇科技",
     "topic": "人工智能",
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "badge": "model"
   },
   {
-    "title": "Serverless Harness：日 2000 万任务的 Qoder 云端托管智能体架构跃迁",
-    "summary": "本文通过拆解 Agent 编排、会话状态和沙箱的 Serverless 架构，详解如何在日均 2000 万任务规模下实现会话启动 P99<500ms、沙箱成本降至常驻模式 1%，并通过流式事件分流、动态队列和持久化策略解决高并发瓶颈，最终显著提升任务成功率和端到端评分。",
-    "url": "https://www.bestblogs.dev/article/39c2e342e7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "title": "如何为 RCA Agent 构建高质量评测集？——来自真实故障的实践与取舍",
+    "summary": "本文系统阐述了构建 RCA Agent 评测集的完整实践方法，包括从真实故障中冻结证据、确定评测目标、设计评分标准以及选型 LLM Judge 等关键取舍与实施步骤。",
+    "url": "https://www.bestblogs.dev/article/5f4545b185?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
     "source": "BestBlogs / 阿里技术",
     "topic": "软件编程",
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "badge": "agent"
+  },
+  {
+    "title": "跳出“图灵陷阱”",
+    "summary": "本文从人类社会性进化出发，阐释了人类独有的客观-反思-规范性思维如何源于协作与沟通，并通过四个命题揭示了从类人猿到现代人类思维的演化轨迹。",
+    "url": "https://www.bestblogs.dev/article/d45d2fe4cb?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 腾讯研究院",
+    "topic": "人工智能",
+    "date": "2026-12-03",
+    "badge": "featured"
+  },
+  {
+    "title": "超 40 亿融资，对话 OceanBase CTO 杨传辉：数据库如何被 AGENT 重做？",
+    "summary": "OceanBase 完成 40 亿融资，对话 CTO 杨传辉阐释数据库如何为 AI Agent 时代重做，包括湖库一体架构、Agent 友好设计及跨境商业化策略。",
+    "url": "https://www.bestblogs.dev/article/fea24b57ee?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 硅谷101",
+    "topic": "商业科技",
+    "date": "2026-12-03",
+    "badge": "agent"
+  },
+  {
+    "title": "入职要老板审批，上班是个「e 人」，豆包工作 AI 同事让我们离不开了",
+    "summary": "字节跳动豆包工作 AI 同事通过飞书平台实现企业级协作，支持 AI 在组织架构中担任正式岗位，显著提升跨团队信息同步与流程自动化效率。",
+    "url": "https://www.bestblogs.dev/article/2e99c0152a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 张子豪",
+    "topic": "人工智能",
+    "date": "2026-12-03",
+    "badge": "featured"
+  },
+  {
+    "title": "从 0 到 1，打造 Agent 记忆系统",
+    "summary": "本文从问题建模、架构选型到工程论证，系统性地构建了一个以人工审核为准入门户的跨会话 Agent 记忆系统，通过七条不变式确保记忆的可审计性、可恢复性和性能稳定性。",
+    "url": "https://www.bestblogs.dev/article/a1f432be89?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 腾讯云开发者",
+    "topic": "软件编程",
+    "date": "2026-12-03",
+    "badge": "agent"
+  },
+  {
+    "title": "Google 悄悄大改了多智能体架构！",
+    "summary": "本文系统拆解了 Google 在 AI 编程平台 Antigravity 中内置的 Swarm 多智能体集群架构，分析了其五层设计、双模型协作机制及实际测试效果，展示了如何通过多智能体协作显著提升软件工程任务的完成率。",
+    "url": "https://www.bestblogs.dev/article/b2934f7045?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / Datawhale",
+    "topic": "人工智能",
+    "date": "2026-12-02",
+    "badge": "model"
   }
 ]
