@@ -1,5 +1,41 @@
 [
   {
+    "title": "祝贺！天问二号成功开展小行星采样！",
+    "summary": "天问二号探测器于 2026 年 12 月 5 日成功对小行星 2016HO3 实施首次采样，通过自主导航与控制完成与小行星的匹配和对准，顺利获取样品并复飞，标志着中国在小行星探测领域取得重大突破。",
+    "url": "https://www.bestblogs.dev/article/d9fb8478a4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 人民日报",
+    "topic": "媒体资讯",
+    "date": "2026-12-05",
+    "badge": "featured"
+  },
+  {
+    "title": "2026 是个人提效年，2027 是组织提效年：企业 AI 落地的下半场怎么走？",
+    "summary": "本文分析了企业 AI 落地从个人提效向组织提效的演进，指出 2026 年的局部加速无法解决全局交付问题，2027 年需通过围绕任务重组、封装共享能力、建立评估标准和持续治理，实现组织级的递归自我改进。",
+    "url": "https://www.bestblogs.dev/article/d14f01fa00?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / InfoQ 中文",
+    "topic": "商业科技",
+    "date": "2026-12-05",
+    "badge": "featured"
+  },
+  {
+    "title": "别再把 AI 当外星生物：DeepMind 新论文反击末日论",
+    "summary": "谷歌 DeepMind 研究者 Sébastien Krier 提出，将 AI 理解为可控的资源而非异种生物，通过模块化服务架构和外部约束，人类可以有效治理 AI，避免宿命论式的末日推演。",
+    "url": "https://www.bestblogs.dev/article/88612191e7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 机器之心",
+    "topic": "人工智能",
+    "date": "2026-12-05",
+    "badge": "featured"
+  },
+  {
+    "title": "一个抑郁症青年的“枯萎”：全家同住，却没人知道他病了多久",
+    "summary": "纪录片《我是 001 号》揭示了孟晨——一位曾被寄予厚望的故宫志愿者——如何因家庭压力、强迫症和抑郁症而陷入精神困境，以及其父母在传统教育模式下对儿子病情的忽视与误判。",
+    "url": "https://www.bestblogs.dev/article/6106c77232?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 南方周末",
+    "topic": "媒体资讯",
+    "date": "2026-12-04",
+    "badge": "featured"
+  },
+  {
     "title": "DeepSeek 改写规则，不是所有模型都能开源",
     "summary": "DeepSeek 首次披露 L1-L3 三级风险分级机制，明确开源模型的安全红线标准，同时设立 AI 科技伦理委员会，坚持开源权重路线以控制 AI 系统性风险。",
     "url": "https://www.bestblogs.dev/article/362913d3aa?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
@@ -34,41 +70,5 @@
     "topic": "商业科技",
     "date": "2026-12-04",
     "badge": "featured"
-  },
-  {
-    "title": "Hy4 开放数学研究原始思维链轨迹，让开源模型成为数学家的好助手",
-    "summary": "腾讯混元 Hy4 通过开源数学模型权重和完整推理轨迹，展示了在 140 道数学开放问题中的 65.7%通过率，突破几何断层学等领域难题，致力于让开源模型成为数学研究的可靠助手。",
-    "url": "https://www.bestblogs.dev/article/1092970f7a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 腾讯混元",
-    "topic": "人工智能",
-    "date": "2026-12-04",
-    "badge": "model"
-  },
-  {
-    "title": "MiniMax 发布 2.74 万亿参数旗舰 M4：架构优化降低 HBM 依赖，昇腾 950DT 上跑出百 Token/秒",
-    "summary": "MiniMax 推出 2.74 万亿参数的开放权重多模态 MoE 模型 M4，采用自研 MSA2 架构与 MFlashKV 技术，在国产芯片上实现高效推理，登顶 Agent Arena Index 榜首。",
-    "url": "https://www.bestblogs.dev/article/a3ba31861f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 李丹、董静",
-    "topic": "人工智能",
-    "date": "2026-12-04",
-    "badge": "agent"
-  },
-  {
-    "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
-    "summary": "Anthropic 员工 Tao Lin 在专访中警示 AI 将在 2027 年超越人类智能，预测 AI 将掌控决策权、导致大众失业，并呼吁放缓 AI 研究速度以应对 AI 马尔萨斯主义的威胁。",
-    "url": "https://www.bestblogs.dev/article/d8740727be?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 阮一峰",
-    "topic": "人工智能",
-    "date": "2026-12-04",
-    "badge": "featured"
-  },
-  {
-    "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
-    "summary": "文章介绍了美团 AIDE 数据研发 Agent 的实践，通过人机协同、规范配置和知识沉淀，实现从需求澄清到可信交付的全流程自动化，显著提升数据开发效率和交付质量。",
-    "url": "https://www.bestblogs.dev/article/d42f9029f5?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 美团 · 技术团队",
-    "topic": "人工智能",
-    "date": "2026-12-03",
-    "badge": "agent"
   }
 ]
