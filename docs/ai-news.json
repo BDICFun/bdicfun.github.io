@@ -1,74 +1,74 @@
 [
   {
-    "title": "祝贺！天问二号成功开展小行星采样！",
-    "summary": "天问二号探测器于 2026 年 12 月 5 日成功对小行星 2016HO3 实施首次采样，通过自主导航与控制完成与小行星的匹配和对准，顺利获取样品并复飞，标志着中国在小行星探测领域取得重大突破。",
-    "url": "https://www.bestblogs.dev/article/d9fb8478a4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 人民日报",
+    "title": "苹果可能没有下一个 iPhone 了，但 AI 时代可以有下一个 iOS",
+    "summary": "文章探讨苹果在 AI 时代是否需要重构 iOS 操作系统，分析了苹果面临的商业逻辑、技术挑战及历史转型经验，以及与 OpenAI、Meta 等竞争对手的战略博弈。",
+    "url": "https://www.bestblogs.dev/article/7c40fb4fd2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 郑廷旭",
     "topic": "媒体资讯",
-    "date": "2026-12-05",
+    "date": "2026-12-07",
     "badge": "featured"
   },
   {
-    "title": "2026 是个人提效年，2027 是组织提效年：企业 AI 落地的下半场怎么走？",
-    "summary": "本文分析了企业 AI 落地从个人提效向组织提效的演进，指出 2026 年的局部加速无法解决全局交付问题，2027 年需通过围绕任务重组、封装共享能力、建立评估标准和持续治理，实现组织级的递归自我改进。",
-    "url": "https://www.bestblogs.dev/article/d14f01fa00?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / InfoQ 中文",
-    "topic": "商业科技",
-    "date": "2026-12-05",
-    "badge": "featured"
-  },
-  {
-    "title": "别再把 AI 当外星生物：DeepMind 新论文反击末日论",
-    "summary": "谷歌 DeepMind 研究者 Sébastien Krier 提出，将 AI 理解为可控的资源而非异种生物，通过模块化服务架构和外部约束，人类可以有效治理 AI，避免宿命论式的末日推演。",
-    "url": "https://www.bestblogs.dev/article/88612191e7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 机器之心",
+    "title": "闫俊杰：Dare to Dream， Build in the Open",
+    "summary": "创始人 IO 在 2026 MiniMax 伙伴日分享中阐述了 Founder Mode 的组织理念，详解了 M4 模型的算力优化技术（MSA2、MFlashKV）、强化学习系统设计及 H3 视频模型的前沿应用，展示了 MiniMax 将智能推向更前沿的技术路径与组织实践。",
+    "url": "https://www.bestblogs.dev/article/c13be6b95c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / MiniMax 稀宇科技",
     "topic": "人工智能",
-    "date": "2026-12-05",
-    "badge": "featured"
-  },
-  {
-    "title": "一个抑郁症青年的“枯萎”：全家同住，却没人知道他病了多久",
-    "summary": "纪录片《我是 001 号》揭示了孟晨——一位曾被寄予厚望的故宫志愿者——如何因家庭压力、强迫症和抑郁症而陷入精神困境，以及其父母在传统教育模式下对儿子病情的忽视与误判。",
-    "url": "https://www.bestblogs.dev/article/6106c77232?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 南方周末",
-    "topic": "媒体资讯",
-    "date": "2026-12-04",
-    "badge": "featured"
-  },
-  {
-    "title": "DeepSeek 改写规则，不是所有模型都能开源",
-    "summary": "DeepSeek 首次披露 L1-L3 三级风险分级机制，明确开源模型的安全红线标准，同时设立 AI 科技伦理委员会，坚持开源权重路线以控制 AI 系统性风险。",
-    "url": "https://www.bestblogs.dev/article/362913d3aa?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 36氪",
-    "topic": "人工智能",
-    "date": "2026-12-04",
+    "date": "2026-12-06",
     "badge": "model"
   },
   {
-    "title": "孙少安原型是谁？路遥弟弟讲了这段往事",
-    "summary": "作者王天云回忆与兄弟路遥的共同生活经历，揭示孙少安是《平凡的世界》人物的原型，以及路遥创作背后的亲情与乡愁。",
-    "url": "https://www.bestblogs.dev/article/f66b8f6ff9?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 人民日报",
-    "topic": "媒体资讯",
-    "date": "2026-12-04",
-    "badge": "featured"
-  },
-  {
-    "title": "投身 AGI 浪潮，字节跳动的探索与思考",
-    "summary": "字节跳动大模型后训练负责人朱文佳在 2026 字节跳动奖学金颁奖典礼上分享了字节在 AGI 浪潮下的战略思考、技术探索及组织演进，坦诚承认差距并坚定坚持自研与 Scaling 路线。",
-    "url": "https://www.bestblogs.dev/article/4975af8955?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 字节跳动Seed",
+    "title": "大投资闭源模型和小投资开源模型何以共存？——一个思考中美 AI 竞争机制的简明框架",
+    "summary": "本文通过构建动态竞争模型，分析了融资、研发效率、技术扩散及市场需求等因素，揭示了中美 AI 产业中大投资闭源模型与小投资开源模型长期共存的内在机制与边界条件。",
+    "url": "https://www.bestblogs.dev/article/f4c4a3a273?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 中国金融四十人论坛",
     "topic": "人工智能",
-    "date": "2026-12-04",
+    "date": "2026-12-06",
     "badge": "model"
   },
   {
-    "title": "直击黄仁勋听证会：AI 教父，走进华盛顿权力场",
-    "summary": "本文围绕黄仁勋因涉及个人婚外情及芯片出口问题被国会听证会质询的事件，揭示了 AI 芯片在地缘政治中的战略价值、英伟达与特朗普之间的利益交织，以及行业对出口管制下的连锁反应。",
-    "url": "https://www.bestblogs.dev/article/ebf049f284?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 晚点LatePost",
-    "topic": "商业科技",
-    "date": "2026-12-04",
+    "title": "“我想陪着戏里的人，一起修一座庙” | 专访李修文",
+    "summary": "本文通过专访李修文，详尽阐述了他如何将戏曲演员的生活与命运写进长篇小说《银灯照》，并探讨了戏曲艺术在现代社会中的价值与存亡之际。",
+    "url": "https://www.bestblogs.dev/article/d12c169849?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 新周刊",
+    "topic": "生活文化",
+    "date": "2026-12-06",
+    "badge": "featured"
+  },
+  {
+    "title": "煤矿工作人员在值班矿长授意下，把瓦斯探头挪到出风口，甲烷超限险情被掩盖……",
+    "summary": "调查揭示贵州六盘水一煤矿为逃避监管将甲烷传感器挪至出风口导致瓦斯超限险情被掩盖，最终查出上万份虚假检测报告，涉及多名责任人被处以刑事制裁。",
+    "url": "https://www.bestblogs.dev/article/cb4c9ec190?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 央视网",
+    "topic": "媒体资讯",
+    "date": "2026-12-06",
+    "badge": "featured"
+  },
+  {
+    "title": "一个年轻数学家的自白：瘫坐、投怀、反击，人类还剩什么？",
+    "summary": "文章通过访谈一位数学家，探讨 AI 对数学领域的冲击与重构，包括博士生的心理反应、AI 在证明中的作用、数学家的职责与未来分工。",
+    "url": "https://www.bestblogs.dev/article/c6eb2f2d9e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 返朴",
+    "topic": "人工智能",
+    "date": "2026-12-06",
+    "badge": "featured"
+  },
+  {
+    "title": "终于！我们把 DeepSeek 超级 Agent 用明白了",
+    "summary": "本文通过接入飞书群聊实践，系统性解析了 DeepSeek Super-agent 架构的四项核心机制，展示了如何通过工单化管理、双层会话设计和状态持久化，让 Agent 在真实研发协作中持续跟进任务，突破人类注意力瓶颈。",
+    "url": "https://www.bestblogs.dev/article/2e6c1bad3f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / Datawhale",
+    "topic": "人工智能",
+    "date": "2026-12-05",
+    "badge": "agent"
+  },
+  {
+    "title": "中国摇滚乐的黄埔军校，为何是它？",
+    "summary": "文章通过迷笛音乐学校与音乐节的历经，揭示了中国摇滚乐从地下文化走向主流的转型过程，以及其在现场演出、青年情绪宣泄与文化生态建设方面的深远影响。",
+    "url": "https://www.bestblogs.dev/article/0aa8b4ec7a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 三联生活周刊",
+    "topic": "生活文化",
+    "date": "2026-12-05",
     "badge": "featured"
   }
 ]
