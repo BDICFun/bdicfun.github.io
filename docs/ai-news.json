@@ -1,11 +1,65 @@
 [
   {
+    "title": "国产大模型的天花板，不该由英伟达决定",
+    "summary": "国产大模型通过 MiniMax M4、DeepSeek V4.1 Flash 和中国电信 Xing4.1-Preview 等技术创新，展示了在昇腾等国产芯片上突破算力瓶颈的路径，重新定义了国产大模型的竞争格局。",
+    "url": "https://www.bestblogs.dev/article/2f3764141d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 张子豪",
+    "topic": "人工智能",
+    "date": "2026-12-07",
+    "badge": "model"
+  },
+  {
+    "title": "Super Agent 到底「超级」在哪？一文拆解核心能力与架构",
+    "summary": "本文系统性地拆解了 Super Agent 的核心价值、五大产品特性（统一性、连续性、机动性、统筹性、主动性）及其对应的架构设计，分析了前端交互、事件分发、Router 与 Worker 层级的职责划分，并对比了 DeepSeek Harness 等头部产品的实现差异。",
+    "url": "https://www.bestblogs.dev/article/45ce0d791f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 腾讯技术工程",
+    "topic": "软件编程",
+    "date": "2026-12-07",
+    "badge": "agent"
+  },
+  {
+    "title": "95.1%的预测准确率，2026 年双 11 大促功能预演模型的设计与实践",
+    "summary": "本文介绍了一种基于五维场景建模、AI 动态修正和多链路交叉验证的双 11 大促功能预演模型，实现了 95.1%的预测准确率和 99%的订单加权覆盖率，系统化地解决了新增玩法带来的测试挑战。",
+    "url": "https://www.bestblogs.dev/article/6933c07421?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 大淘宝技术",
+    "topic": "软件编程",
+    "date": "2026-12-07",
+    "badge": "model"
+  },
+  {
+    "title": "阶跃首席科学家张祥雨：Coding 是物理世界的一种表征",
+    "summary": "阶跃首席科学家张祥雨阐述了 Coding 作为物理世界表征、RSI 数据生产机制、Step 5 架构设计及 Loop Transformer 的潜力，揭示了大模型研发中的关键技术思考与实践挑战。",
+    "url": "https://www.bestblogs.dev/article/c2ee58483c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 阶跃星辰",
+    "topic": "人工智能",
+    "date": "2026-12-07",
+    "badge": "model"
+  },
+  {
     "title": "苹果可能没有下一个 iPhone 了，但 AI 时代可以有下一个 iOS",
     "summary": "文章探讨苹果在 AI 时代是否需要重构 iOS 操作系统，分析了苹果面临的商业逻辑、技术挑战及历史转型经验，以及与 OpenAI、Meta 等竞争对手的战略博弈。",
     "url": "https://www.bestblogs.dev/article/7c40fb4fd2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
     "source": "BestBlogs / 郑廷旭",
     "topic": "媒体资讯",
     "date": "2026-12-07",
+    "badge": "featured"
+  },
+  {
+    "title": "「烫手」的班主任",
+    "summary": "本文通过多位班主任的真实经历揭示了当代中小学教师面临的系统性压力：工作负担过重、收入与付出不匹配、权责失衡以及家庭与社会因素共同导致的职业危机，反映了教育系统中班主任岗位的结构性困境。",
+    "url": "https://www.bestblogs.dev/article/fd6a08f326?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 人物",
+    "topic": "媒体资讯",
+    "date": "2026-12-07",
+    "badge": "featured"
+  },
+  {
+    "title": "AI 与密码学危机始末。",
+    "summary": "本文梳理了 AI 在密码学领域发现的底层数学弱点引发的密码危机，从 RSA 和椭圆曲线密码学的原理，到 Shor 算法、后量子密码学，再到政府紧急升级的连锁反应，最终揭示了 AI 加速数学发现与人类安全迁移之间日益拉大的鸿沟。",
+    "url": "https://www.bestblogs.dev/article/c1766282e2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 数字生命卡兹克",
+    "topic": "人工智能",
+    "date": "2026-12-06",
     "badge": "featured"
   },
   {
@@ -16,59 +70,5 @@
     "topic": "人工智能",
     "date": "2026-12-06",
     "badge": "model"
-  },
-  {
-    "title": "大投资闭源模型和小投资开源模型何以共存？——一个思考中美 AI 竞争机制的简明框架",
-    "summary": "本文通过构建动态竞争模型，分析了融资、研发效率、技术扩散及市场需求等因素，揭示了中美 AI 产业中大投资闭源模型与小投资开源模型长期共存的内在机制与边界条件。",
-    "url": "https://www.bestblogs.dev/article/f4c4a3a273?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 中国金融四十人论坛",
-    "topic": "人工智能",
-    "date": "2026-12-06",
-    "badge": "model"
-  },
-  {
-    "title": "“我想陪着戏里的人，一起修一座庙” | 专访李修文",
-    "summary": "本文通过专访李修文，详尽阐述了他如何将戏曲演员的生活与命运写进长篇小说《银灯照》，并探讨了戏曲艺术在现代社会中的价值与存亡之际。",
-    "url": "https://www.bestblogs.dev/article/d12c169849?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 新周刊",
-    "topic": "生活文化",
-    "date": "2026-12-06",
-    "badge": "featured"
-  },
-  {
-    "title": "煤矿工作人员在值班矿长授意下，把瓦斯探头挪到出风口，甲烷超限险情被掩盖……",
-    "summary": "调查揭示贵州六盘水一煤矿为逃避监管将甲烷传感器挪至出风口导致瓦斯超限险情被掩盖，最终查出上万份虚假检测报告，涉及多名责任人被处以刑事制裁。",
-    "url": "https://www.bestblogs.dev/article/cb4c9ec190?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 央视网",
-    "topic": "媒体资讯",
-    "date": "2026-12-06",
-    "badge": "featured"
-  },
-  {
-    "title": "一个年轻数学家的自白：瘫坐、投怀、反击，人类还剩什么？",
-    "summary": "文章通过访谈一位数学家，探讨 AI 对数学领域的冲击与重构，包括博士生的心理反应、AI 在证明中的作用、数学家的职责与未来分工。",
-    "url": "https://www.bestblogs.dev/article/c6eb2f2d9e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 返朴",
-    "topic": "人工智能",
-    "date": "2026-12-06",
-    "badge": "featured"
-  },
-  {
-    "title": "终于！我们把 DeepSeek 超级 Agent 用明白了",
-    "summary": "本文通过接入飞书群聊实践，系统性解析了 DeepSeek Super-agent 架构的四项核心机制，展示了如何通过工单化管理、双层会话设计和状态持久化，让 Agent 在真实研发协作中持续跟进任务，突破人类注意力瓶颈。",
-    "url": "https://www.bestblogs.dev/article/2e6c1bad3f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / Datawhale",
-    "topic": "人工智能",
-    "date": "2026-12-05",
-    "badge": "agent"
-  },
-  {
-    "title": "中国摇滚乐的黄埔军校，为何是它？",
-    "summary": "文章通过迷笛音乐学校与音乐节的历经，揭示了中国摇滚乐从地下文化走向主流的转型过程，以及其在现场演出、青年情绪宣泄与文化生态建设方面的深远影响。",
-    "url": "https://www.bestblogs.dev/article/0aa8b4ec7a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 三联生活周刊",
-    "topic": "生活文化",
-    "date": "2026-12-05",
-    "badge": "featured"
   }
 ]
