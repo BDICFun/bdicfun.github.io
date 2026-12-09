@@ -1,74 +1,74 @@
 [
   {
-    "title": "国产大模型的天花板，不该由英伟达决定",
-    "summary": "国产大模型通过 MiniMax M4、DeepSeek V4.1 Flash 和中国电信 Xing4.1-Preview 等技术创新，展示了在昇腾等国产芯片上突破算力瓶颈的路径，重新定义了国产大模型的竞争格局。",
-    "url": "https://www.bestblogs.dev/article/2f3764141d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 张子豪",
-    "topic": "人工智能",
-    "date": "2026-12-07",
-    "badge": "model"
-  },
-  {
-    "title": "Super Agent 到底「超级」在哪？一文拆解核心能力与架构",
-    "summary": "本文系统性地拆解了 Super Agent 的核心价值、五大产品特性（统一性、连续性、机动性、统筹性、主动性）及其对应的架构设计，分析了前端交互、事件分发、Router 与 Worker 层级的职责划分，并对比了 DeepSeek Harness 等头部产品的实现差异。",
-    "url": "https://www.bestblogs.dev/article/45ce0d791f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 腾讯技术工程",
+    "title": "基于 Jev 的高性能自动化 Agent Harness：15 秒操控真机从桌面进入淘宝直播",
+    "summary": "本文提出基于 Jev 模型和 Graph One 业务图的高性能自动化 Agent 架构，成功在 15 秒内操控 Android 真机完成从桌面进入淘宝直播间的复杂任务，显著优于传统多模态 LLM Agent。",
+    "url": "https://www.bestblogs.dev/article/85c91720fa?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 大淘宝技术",
     "topic": "软件编程",
-    "date": "2026-12-07",
+    "date": "2026-12-09",
     "badge": "agent"
   },
   {
-    "title": "95.1%的预测准确率，2026 年双 11 大促功能预演模型的设计与实践",
-    "summary": "本文介绍了一种基于五维场景建模、AI 动态修正和多链路交叉验证的双 11 大促功能预演模型，实现了 95.1%的预测准确率和 99%的订单加权覆盖率，系统化地解决了新增玩法带来的测试挑战。",
-    "url": "https://www.bestblogs.dev/article/6933c07421?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 大淘宝技术",
+    "title": "人类已经不是 AI 最大的用户：3130 万亿 Token 智能体接管八成 ，国产模型成最大赢家",
+    "summary": "AI Agent 已成为 Token 消耗的主力军，取代人类成为 OpenRouter 平台最大的用户，同时国产开源模型凭借成本优势和 Agent 高频调用成为市场最大赢家。",
+    "url": "https://www.bestblogs.dev/article/913d576194?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 张子豪",
+    "topic": "人工智能",
+    "date": "2026-12-09",
+    "badge": "agent"
+  },
+  {
+    "title": "拆解 DeepSeek Harness：给 Agent 发一条消息后，到底发生了什么？",
+    "summary": "本文通过追踪一条用户消息在 DeepSeek Harness 中的完整生命周期，系统拆解了 Agent 框架的八大核心阶段，揭示了幂等准入、收件箱持久化、动态工具集、前缀缓存保护、上下文压缩视图替换、流式双路分发等工程化设计细节。",
+    "url": "https://www.bestblogs.dev/article/0d33dd7fc7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 腾讯云开发者",
     "topic": "软件编程",
-    "date": "2026-12-07",
+    "date": "2026-12-09",
+    "badge": "agent"
+  },
+  {
+    "title": "经参思享汇丨世界在 20 年后终于追上了他——专访中国工程院院士李德毅",
+    "summary": "中国工程院院士李德毅在 2003 年首次提出 '认知物理学' 概念，经过 20 多年的坚持，该理论体系终于在 2024 年诺贝尔物理学奖授予 AI 研究者后得到全球认可，标志着物理学正式转向研究认知问题。",
+    "url": "https://www.bestblogs.dev/article/bd240f8305?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / jjckb.xinhuanet.com",
+    "topic": "人工智能",
+    "date": "2026-12-08",
+    "badge": "featured"
+  },
+  {
+    "title": "中国能源网，如何接住全球最高用电负荷 15.6 亿千瓦？",
+    "summary": "中国电力系统已建成多元化、自主化、立体化的能源安全网，成功接住了 2026 年 15.6 亿千瓦的全球最高用电负荷峰值，并正向新型电力系统转型。",
+    "url": "https://www.bestblogs.dev/article/74a2a739b6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 南方周末",
+    "topic": "投资财经",
+    "date": "2026-12-08",
+    "badge": "featured"
+  },
+  {
+    "title": "唯一入选《自然》2026 年度科学人物的中国人，黄燕萍到底发现了个啥？",
+    "summary": "本文讲述了中国科学家黄燕萍 17 年追捕胶球粒子 X(2370)的历程，最终通过 BESIII 实验数据确认其为由纯胶子构成的唯一已知传递力物质，检验了量子色动力学预言，拓展了强子物理认识。",
+    "url": "https://www.bestblogs.dev/article/328c2641e6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 果壳",
+    "topic": "生活文化",
+    "date": "2026-12-08",
+    "badge": "featured"
+  },
+  {
+    "title": "“人往后退一点”：在 4000 个应用和数亿行代码之间，AI 如何进化淘宝",
+    "summary": "本文通过淘宝免定卡案例，揭示 AI 如何在庞大技术系统中高效研发与运维，探讨领域模型、仿真环境和 AI 原生研发平台的构建路径。",
+    "url": "https://www.bestblogs.dev/article/9830ce705a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 硅谷101",
+    "topic": "商业科技",
+    "date": "2026-12-08",
     "badge": "model"
   },
   {
-    "title": "阶跃首席科学家张祥雨：Coding 是物理世界的一种表征",
-    "summary": "阶跃首席科学家张祥雨阐述了 Coding 作为物理世界表征、RSI 数据生产机制、Step 5 架构设计及 Loop Transformer 的潜力，揭示了大模型研发中的关键技术思考与实践挑战。",
-    "url": "https://www.bestblogs.dev/article/c2ee58483c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 阶跃星辰",
+    "title": "我发起了一场大模型文风整顿运动",
+    "summary": "作者基于 520 万字语料构建中文写作自然度基准，通过 22 项指标对 15 个主流大模型进行文风评测，发现 Gemini 4 Carbon 表现最佳，并揭示了模型写作中破折号滥用、结论冒号过多、比喻失准等系统性「AI 味」特征。",
+    "url": "https://www.bestblogs.dev/article/9d9667b8d8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 葬AI",
     "topic": "人工智能",
-    "date": "2026-12-07",
-    "badge": "model"
-  },
-  {
-    "title": "苹果可能没有下一个 iPhone 了，但 AI 时代可以有下一个 iOS",
-    "summary": "文章探讨苹果在 AI 时代是否需要重构 iOS 操作系统，分析了苹果面临的商业逻辑、技术挑战及历史转型经验，以及与 OpenAI、Meta 等竞争对手的战略博弈。",
-    "url": "https://www.bestblogs.dev/article/7c40fb4fd2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 郑廷旭",
-    "topic": "媒体资讯",
-    "date": "2026-12-07",
-    "badge": "featured"
-  },
-  {
-    "title": "「烫手」的班主任",
-    "summary": "本文通过多位班主任的真实经历揭示了当代中小学教师面临的系统性压力：工作负担过重、收入与付出不匹配、权责失衡以及家庭与社会因素共同导致的职业危机，反映了教育系统中班主任岗位的结构性困境。",
-    "url": "https://www.bestblogs.dev/article/fd6a08f326?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 人物",
-    "topic": "媒体资讯",
-    "date": "2026-12-07",
-    "badge": "featured"
-  },
-  {
-    "title": "AI 与密码学危机始末。",
-    "summary": "本文梳理了 AI 在密码学领域发现的底层数学弱点引发的密码危机，从 RSA 和椭圆曲线密码学的原理，到 Shor 算法、后量子密码学，再到政府紧急升级的连锁反应，最终揭示了 AI 加速数学发现与人类安全迁移之间日益拉大的鸿沟。",
-    "url": "https://www.bestblogs.dev/article/c1766282e2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 数字生命卡兹克",
-    "topic": "人工智能",
-    "date": "2026-12-06",
-    "badge": "featured"
-  },
-  {
-    "title": "闫俊杰：Dare to Dream， Build in the Open",
-    "summary": "创始人 IO 在 2026 MiniMax 伙伴日分享中阐述了 Founder Mode 的组织理念，详解了 M4 模型的算力优化技术（MSA2、MFlashKV）、强化学习系统设计及 H3 视频模型的前沿应用，展示了 MiniMax 将智能推向更前沿的技术路径与组织实践。",
-    "url": "https://www.bestblogs.dev/article/c13be6b95c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / MiniMax 稀宇科技",
-    "topic": "人工智能",
-    "date": "2026-12-06",
+    "date": "2026-12-08",
     "badge": "model"
   }
 ]
