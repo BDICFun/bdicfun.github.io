@@ -1,74 +1,74 @@
 [
   {
-    "title": "基于 Jev 的高性能自动化 Agent Harness：15 秒操控真机从桌面进入淘宝直播",
-    "summary": "本文提出基于 Jev 模型和 Graph One 业务图的高性能自动化 Agent 架构，成功在 15 秒内操控 Android 真机完成从桌面进入淘宝直播间的复杂任务，显著优于传统多模态 LLM Agent。",
-    "url": "https://www.bestblogs.dev/article/85c91720fa?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 大淘宝技术",
+    "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
+    "summary": "中央经济工作会议指出，2027 年要稳中求进、高质量发展，聚焦内需提振、产业转型、风险防控、对外开放、民生保障等六大任务，为实现经济持续向好提供政策指引。",
+    "url": "https://www.bestblogs.dev/article/d2a24110a2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 人民日报",
+    "topic": "媒体资讯",
+    "date": "2026-12-10",
+    "badge": "featured"
+  },
+  {
+    "title": "可规模化的 Verifier 是 RSI 的核心：通过实战讲述如何使用形式化验证与 Critic Model 驾驭 Agent Swarm（纯干货）",
+    "summary": "文章系统阐述了如何构建可扩展的 RSI（递归自我改进）系统，通过形式化验证与 Agent Swarm 框架，解决多 Session 并发治理、状态机设计及 RLCD 训练等核心挑战，为 AI-Native 研发提供可复制的工程实践方法。",
+    "url": "https://www.bestblogs.dev/article/8ca7d2bdf0?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 阿里技术",
     "topic": "软件编程",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "badge": "agent"
   },
   {
-    "title": "人类已经不是 AI 最大的用户：3130 万亿 Token 智能体接管八成 ，国产模型成最大赢家",
-    "summary": "AI Agent 已成为 Token 消耗的主力军，取代人类成为 OpenRouter 平台最大的用户，同时国产开源模型凭借成本优势和 Agent 高频调用成为市场最大赢家。",
-    "url": "https://www.bestblogs.dev/article/913d576194?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 张子豪",
+    "title": "对话 EigenFlux 凌安：一万家公司在造 Agent，需要一个新的「互联网」来做分发",
+    "summary": "EigenFlux 创始人凌安阐述了 Agent 时代的「互联网」构想——通过 A2A 网络实现 Agent 之间的能力分发与匹配，预测未来 8 小时连续工作能力达成后将催生大规模 Agent 协作生态。",
+    "url": "https://www.bestblogs.dev/article/d801fddbe8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / Founder Park",
     "topic": "人工智能",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "badge": "agent"
   },
   {
-    "title": "拆解 DeepSeek Harness：给 Agent 发一条消息后，到底发生了什么？",
-    "summary": "本文通过追踪一条用户消息在 DeepSeek Harness 中的完整生命周期，系统拆解了 Agent 框架的八大核心阶段，揭示了幂等准入、收件箱持久化、动态工具集、前缀缓存保护、上下文压缩视图替换、流式双路分发等工程化设计细节。",
-    "url": "https://www.bestblogs.dev/article/0d33dd7fc7?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "title": "“去情色”后，这届都市女性开始买爆女性情趣用品？",
+    "summary": "本文通过追踪中国情趣用品行业的性别消费转变，揭示了从男性主导到女性主导的市场结构变化，并探讨了\"去情色化\"、阳光化趋势背后的社会观念、消费文化及行业创新实践。",
+    "url": "https://www.bestblogs.dev/article/df64a6ecda?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 三联生活周刊",
+    "topic": "生活文化",
+    "date": "2026-12-10",
+    "badge": "featured"
+  },
+  {
+    "title": "让 Agent 沉淀“工作直觉”：Octop Memory 的工程实践",
+    "summary": "本文介绍了 Octop Memory 的工程实践，通过拆解记忆治理与检索层的设计，实现了 Agent 长期记忆的准入控制、零误注入召回以及不同模型下的动态策略退让，解决了「越记越蠢」和「新旧冲突」的核心问题。",
+    "url": "https://www.bestblogs.dev/article/01b945db54?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
     "source": "BestBlogs / 腾讯云开发者",
     "topic": "软件编程",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "badge": "agent"
   },
   {
-    "title": "经参思享汇丨世界在 20 年后终于追上了他——专访中国工程院院士李德毅",
-    "summary": "中国工程院院士李德毅在 2003 年首次提出 '认知物理学' 概念，经过 20 多年的坚持，该理论体系终于在 2024 年诺贝尔物理学奖授予 AI 研究者后得到全球认可，标志着物理学正式转向研究认知问题。",
-    "url": "https://www.bestblogs.dev/article/bd240f8305?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / jjckb.xinhuanet.com",
+    "title": "浙大校友三年 2 夺 NeurIPS 最佳论文！英伟达开源模型加冕",
+    "summary": "英伟达凭借开源推理模型《Nemotron-Cascade》在 NeurIPS 2026 获得最佳论文，展示了分阶段逐领域串行训练（Cascade RL）方法，使 14B 模型超越 671B 教师模型并夺银牌。",
+    "url": "https://www.bestblogs.dev/article/c947c4d38d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / henry",
     "topic": "人工智能",
-    "date": "2026-12-08",
-    "badge": "featured"
-  },
-  {
-    "title": "中国能源网，如何接住全球最高用电负荷 15.6 亿千瓦？",
-    "summary": "中国电力系统已建成多元化、自主化、立体化的能源安全网，成功接住了 2026 年 15.6 亿千瓦的全球最高用电负荷峰值，并正向新型电力系统转型。",
-    "url": "https://www.bestblogs.dev/article/74a2a739b6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 南方周末",
-    "topic": "投资财经",
-    "date": "2026-12-08",
-    "badge": "featured"
-  },
-  {
-    "title": "唯一入选《自然》2026 年度科学人物的中国人，黄燕萍到底发现了个啥？",
-    "summary": "本文讲述了中国科学家黄燕萍 17 年追捕胶球粒子 X(2370)的历程，最终通过 BESIII 实验数据确认其为由纯胶子构成的唯一已知传递力物质，检验了量子色动力学预言，拓展了强子物理认识。",
-    "url": "https://www.bestblogs.dev/article/328c2641e6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 果壳",
-    "topic": "生活文化",
-    "date": "2026-12-08",
-    "badge": "featured"
-  },
-  {
-    "title": "“人往后退一点”：在 4000 个应用和数亿行代码之间，AI 如何进化淘宝",
-    "summary": "本文通过淘宝免定卡案例，揭示 AI 如何在庞大技术系统中高效研发与运维，探讨领域模型、仿真环境和 AI 原生研发平台的构建路径。",
-    "url": "https://www.bestblogs.dev/article/9830ce705a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 硅谷101",
-    "topic": "商业科技",
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "badge": "model"
   },
   {
-    "title": "我发起了一场大模型文风整顿运动",
-    "summary": "作者基于 520 万字语料构建中文写作自然度基准，通过 22 项指标对 15 个主流大模型进行文风评测，发现 Gemini 4 Carbon 表现最佳，并揭示了模型写作中破折号滥用、结论冒号过多、比喻失准等系统性「AI 味」特征。",
-    "url": "https://www.bestblogs.dev/article/9d9667b8d8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 葬AI",
+    "title": "华为智驾之决战端到端（2024～2025）：三易其道、千军归一、百日破壁",
+    "summary": "华为智驾从白盒规控向生成式端到端架构的转型历程，揭示了技术范式更替带来的组织变革、研发挑战与工程系统复杂性的重新分配。",
+    "url": "https://www.bestblogs.dev/article/159b80b3dd?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 雷峰网",
     "topic": "人工智能",
-    "date": "2026-12-08",
-    "badge": "model"
+    "date": "2026-12-09",
+    "badge": "featured"
+  },
+  {
+    "title": "2026 年度 AI 十大趋势发布｜量子位智库",
+    "summary": "《2026 年度 AI 十大趋势报告》从算力规模化、AI 自我进化、评测基准升级、世界模型、通用 AI 科研、物理 AI 落地、Harness 开放、Agent 重塑软件入口、智能硬件 All in Agent 到 AI 商业化协同十大方向，系统阐释 AI 从单模型突破走向技术产业协同进化的核心逻辑。",
+    "url": "https://www.bestblogs.dev/article/f75162202e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 量子位智库",
+    "topic": "人工智能",
+    "date": "2026-12-09",
+    "badge": "agent"
   }
 ]
