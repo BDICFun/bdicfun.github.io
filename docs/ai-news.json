@@ -1,9 +1,45 @@
 [
   {
+    "title": "让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践",
+    "summary": "文章介绍了美团通过构建搜索运营本体（Ontology），让 Agent 理解业务数据，实现从取数到分析的自动化，并搭建分层评测体系驱动持续优化。",
+    "url": "https://www.bestblogs.dev/article/a9e704a616?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 美团 · 技术团队",
+    "topic": "人工智能",
+    "date": "2026-12-10",
+    "badge": "agent"
+  },
+  {
+    "title": "日产一万部、爆款万分之三：AI 短剧还能赚到钱吗？",
+    "summary": "本文通过圆桌访谈拆解 AI 短剧的爆款率、出海策略与商业账本，指出东南亚、拉美是小团队的首选市场，同时阐明中长剧与互动影游的不同盈利逻辑。",
+    "url": "https://www.bestblogs.dev/article/0db896e893?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 非凡产研",
+    "topic": "人工智能",
+    "date": "2026-12-10",
+    "badge": "featured"
+  },
+  {
+    "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
+    "summary": "中央经济工作会议在北京举行，习近平发表重要讲话总结 2026 年经济工作，部署 2027 年重点任务，围绕内需、转型、风险防控、对外开放、民生保障等六大方面提出具体政策要求。",
+    "url": "https://www.bestblogs.dev/article/b29ecede46?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 央广网",
+    "topic": "媒体资讯",
+    "date": "2026-12-10",
+    "badge": "featured"
+  },
+  {
     "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
     "summary": "中央经济工作会议指出，2027 年要稳中求进、高质量发展，聚焦内需提振、产业转型、风险防控、对外开放、民生保障等六大任务，为实现经济持续向好提供政策指引。",
     "url": "https://www.bestblogs.dev/article/d2a24110a2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
     "source": "BestBlogs / 人民日报",
+    "topic": "媒体资讯",
+    "date": "2026-12-10",
+    "badge": "featured"
+  },
+  {
+    "title": "泸州花坛埋尸案：寻母 28 年",
+    "summary": "文章通过一位男子 28 年的寻找与调查，还原了泸州“花坛埋尸案”的案件经过，揭示了母亲被杀害后遗体埋藏、家庭层层隐瞒以及寻母之路上的情感与心理创伤。",
+    "url": "https://www.bestblogs.dev/article/43a6816ea2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 凤凰网",
     "topic": "媒体资讯",
     "date": "2026-12-10",
     "badge": "featured"
@@ -18,57 +54,21 @@
     "badge": "agent"
   },
   {
-    "title": "对话 EigenFlux 凌安：一万家公司在造 Agent，需要一个新的「互联网」来做分发",
-    "summary": "EigenFlux 创始人凌安阐述了 Agent 时代的「互联网」构想——通过 A2A 网络实现 Agent 之间的能力分发与匹配，预测未来 8 小时连续工作能力达成后将催生大规模 Agent 协作生态。",
-    "url": "https://www.bestblogs.dev/article/d801fddbe8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / Founder Park",
-    "topic": "人工智能",
-    "date": "2026-12-10",
-    "badge": "agent"
-  },
-  {
-    "title": "“去情色”后，这届都市女性开始买爆女性情趣用品？",
-    "summary": "本文通过追踪中国情趣用品行业的性别消费转变，揭示了从男性主导到女性主导的市场结构变化，并探讨了\"去情色化\"、阳光化趋势背后的社会观念、消费文化及行业创新实践。",
-    "url": "https://www.bestblogs.dev/article/df64a6ecda?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 三联生活周刊",
-    "topic": "生活文化",
-    "date": "2026-12-10",
-    "badge": "featured"
-  },
-  {
-    "title": "让 Agent 沉淀“工作直觉”：Octop Memory 的工程实践",
-    "summary": "本文介绍了 Octop Memory 的工程实践，通过拆解记忆治理与检索层的设计，实现了 Agent 长期记忆的准入控制、零误注入召回以及不同模型下的动态策略退让，解决了「越记越蠢」和「新旧冲突」的核心问题。",
-    "url": "https://www.bestblogs.dev/article/01b945db54?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 腾讯云开发者",
+    "title": "基于多智能体 RSI 自进化的百度垂类搜索智能诊断系统实践",
+    "summary": "本文介绍了百度垂类搜索智能诊断系统的多 Agent RSI 自进化实践，通过 Supervisor 调度 10+ 个专家 Agent，结合确定性 Harness、自动评估和 A/B 验证，实现月均诊断 500+ 次、分发准确率 98%、问题解决率 80% 以上。",
+    "url": "https://www.bestblogs.dev/article/4d7febee06?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 百度Geek说",
     "topic": "软件编程",
     "date": "2026-12-10",
     "badge": "agent"
   },
   {
-    "title": "浙大校友三年 2 夺 NeurIPS 最佳论文！英伟达开源模型加冕",
-    "summary": "英伟达凭借开源推理模型《Nemotron-Cascade》在 NeurIPS 2026 获得最佳论文，展示了分阶段逐领域串行训练（Cascade RL）方法，使 14B 模型超越 671B 教师模型并夺银牌。",
-    "url": "https://www.bestblogs.dev/article/c947c4d38d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / henry",
+    "title": "AI 摧毁数学一间屋，但数学还有一个宇宙",
+    "summary": "AI 在解决黎曼猜想等重大数学问题后，引发数学界深度反思，揭示 AI 正在重塑数学研究范式，同时也带来教育、职业路径和学术体系的结构性挑战。",
+    "url": "https://www.bestblogs.dev/article/b6983b7845?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 智能涌现",
     "topic": "人工智能",
-    "date": "2026-12-09",
-    "badge": "model"
-  },
-  {
-    "title": "华为智驾之决战端到端（2024～2025）：三易其道、千军归一、百日破壁",
-    "summary": "华为智驾从白盒规控向生成式端到端架构的转型历程，揭示了技术范式更替带来的组织变革、研发挑战与工程系统复杂性的重新分配。",
-    "url": "https://www.bestblogs.dev/article/159b80b3dd?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 雷峰网",
-    "topic": "人工智能",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "badge": "featured"
-  },
-  {
-    "title": "2026 年度 AI 十大趋势发布｜量子位智库",
-    "summary": "《2026 年度 AI 十大趋势报告》从算力规模化、AI 自我进化、评测基准升级、世界模型、通用 AI 科研、物理 AI 落地、Harness 开放、Agent 重塑软件入口、智能硬件 All in Agent 到 AI 商业化协同十大方向，系统阐释 AI 从单模型突破走向技术产业协同进化的核心逻辑。",
-    "url": "https://www.bestblogs.dev/article/f75162202e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 量子位智库",
-    "topic": "人工智能",
-    "date": "2026-12-09",
-    "badge": "agent"
   }
 ]
