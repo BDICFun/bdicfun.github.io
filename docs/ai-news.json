@@ -1,5 +1,59 @@
 [
   {
+    "title": "实测：AI Agent 从零开发完整后台系统",
+    "summary": "作者亲自监督 AI 从零开发完整后台系统，历时 1 小时 40 分钟交付可运行代码，但发现鉴权设计缺陷和登录防计时侧信道失效，最终独立复核得 89 分。",
+    "url": "https://www.bestblogs.dev/article/c80180ba13?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 技术派罗恩",
+    "topic": "软件编程",
+    "date": "2026-12-12",
+    "badge": "agent"
+  },
+  {
+    "title": "三星堆青铜神树、太阳形器怎么做出来的？一文读懂",
+    "summary": "本文通过对三星堆青铜神树、太阳形器等实物的分析，阐释了三星堆青铜器采用的焊接技术（以铜焊为主）与殷墟铸接技术的差异，探讨了技术选择背后的功能需求和文化内涵。",
+    "url": "https://www.bestblogs.dev/article/9c8d95b608?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 人民日报",
+    "topic": "媒体资讯",
+    "date": "2026-12-12",
+    "badge": "featured"
+  },
+  {
+    "title": "微信业务是如何训练大模型的？一文读懂 GCore 训练框架",
+    "summary": "本文详解了微信团队构建的 GCore 大模型训练框架，阐述了其在算法编排、模型并行、资源调度、设备适配和故障恢复等方面的系统化解决方案，支撑了 AI 问答、小微、小程序小工具、微信小店及图像视频生成等多业务场景的高效训练。",
+    "url": "https://www.bestblogs.dev/article/5bd9b93217?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 腾讯技术工程",
+    "topic": "人工智能",
+    "date": "2026-12-11",
+    "badge": "model"
+  },
+  {
+    "title": "Skill 路由优化实战：基于真实业务请求的 description 自进化",
+    "summary": "本文提出了一套基于归因分析、描述改写、回归验证和经验沉淀的闭环迭代方法，用于优化 Agent Skill 路由描述，最终将开发集路由准确率提升至 91.18%。",
+    "url": "https://www.bestblogs.dev/article/6868dec02a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 大淘宝技术",
+    "topic": "软件编程",
+    "date": "2026-12-11",
+    "badge": "agent"
+  },
+  {
+    "title": "行星诞生之初：尘埃如何在“风浪”中聚集？",
+    "summary": "文章通过高分辨率数值模拟阐明，在盘风、湍流和磁场共同作用的原行星盘环境中，尘埃仍能聚集成高密度团块，为后续星子形成提供条件。",
+    "url": "https://www.bestblogs.dev/article/04a8be6e9b?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 中科院物理所",
+    "topic": "媒体资讯",
+    "date": "2026-12-11",
+    "badge": "featured"
+  },
+  {
+    "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
+    "summary": "AI 模型破解椭圆曲线加密算法，将 P-256 安全性从 128 位降至 85 位，引发行业紧急过渡到后量子密码的警觉，揭示密码学在 AI 时代的重大挑战。",
+    "url": "https://www.bestblogs.dev/article/e684ccc38c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 阮一峰",
+    "topic": "软件编程",
+    "date": "2026-12-10",
+    "badge": "model"
+  },
+  {
     "title": "让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践",
     "summary": "文章介绍了美团通过构建搜索运营本体（Ontology），让 Agent 理解业务数据，实现从取数到分析的自动化，并搭建分层评测体系驱动持续优化。",
     "url": "https://www.bestblogs.dev/article/a9e704a616?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
@@ -9,66 +63,12 @@
     "badge": "agent"
   },
   {
-    "title": "日产一万部、爆款万分之三：AI 短剧还能赚到钱吗？",
-    "summary": "本文通过圆桌访谈拆解 AI 短剧的爆款率、出海策略与商业账本，指出东南亚、拉美是小团队的首选市场，同时阐明中长剧与互动影游的不同盈利逻辑。",
-    "url": "https://www.bestblogs.dev/article/0db896e893?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 非凡产研",
+    "title": "The tradeoffs of small AI for development",
+    "summary": "文章从 AI 计算扩张规律出发，系统分析小型 AI 在发展中国家的三种定义（模型规模、任务范围、连接需求）及其权衡，为决策者提供基于约束条件的选择框架。",
+    "url": "https://www.bestblogs.dev/article/c498533636?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / blogs.worldbank.org",
     "topic": "人工智能",
     "date": "2026-12-10",
-    "badge": "featured"
-  },
-  {
-    "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
-    "summary": "中央经济工作会议在北京举行，习近平发表重要讲话总结 2026 年经济工作，部署 2027 年重点任务，围绕内需、转型、风险防控、对外开放、民生保障等六大方面提出具体政策要求。",
-    "url": "https://www.bestblogs.dev/article/b29ecede46?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 央广网",
-    "topic": "媒体资讯",
-    "date": "2026-12-10",
-    "badge": "featured"
-  },
-  {
-    "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
-    "summary": "中央经济工作会议指出，2027 年要稳中求进、高质量发展，聚焦内需提振、产业转型、风险防控、对外开放、民生保障等六大任务，为实现经济持续向好提供政策指引。",
-    "url": "https://www.bestblogs.dev/article/d2a24110a2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 人民日报",
-    "topic": "媒体资讯",
-    "date": "2026-12-10",
-    "badge": "featured"
-  },
-  {
-    "title": "泸州花坛埋尸案：寻母 28 年",
-    "summary": "文章通过一位男子 28 年的寻找与调查，还原了泸州“花坛埋尸案”的案件经过，揭示了母亲被杀害后遗体埋藏、家庭层层隐瞒以及寻母之路上的情感与心理创伤。",
-    "url": "https://www.bestblogs.dev/article/43a6816ea2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 凤凰网",
-    "topic": "媒体资讯",
-    "date": "2026-12-10",
-    "badge": "featured"
-  },
-  {
-    "title": "可规模化的 Verifier 是 RSI 的核心：通过实战讲述如何使用形式化验证与 Critic Model 驾驭 Agent Swarm（纯干货）",
-    "summary": "文章系统阐述了如何构建可扩展的 RSI（递归自我改进）系统，通过形式化验证与 Agent Swarm 框架，解决多 Session 并发治理、状态机设计及 RLCD 训练等核心挑战，为 AI-Native 研发提供可复制的工程实践方法。",
-    "url": "https://www.bestblogs.dev/article/8ca7d2bdf0?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 阿里技术",
-    "topic": "软件编程",
-    "date": "2026-12-10",
-    "badge": "agent"
-  },
-  {
-    "title": "基于多智能体 RSI 自进化的百度垂类搜索智能诊断系统实践",
-    "summary": "本文介绍了百度垂类搜索智能诊断系统的多 Agent RSI 自进化实践，通过 Supervisor 调度 10+ 个专家 Agent，结合确定性 Harness、自动评估和 A/B 验证，实现月均诊断 500+ 次、分发准确率 98%、问题解决率 80% 以上。",
-    "url": "https://www.bestblogs.dev/article/4d7febee06?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 百度Geek说",
-    "topic": "软件编程",
-    "date": "2026-12-10",
-    "badge": "agent"
-  },
-  {
-    "title": "AI 摧毁数学一间屋，但数学还有一个宇宙",
-    "summary": "AI 在解决黎曼猜想等重大数学问题后，引发数学界深度反思，揭示 AI 正在重塑数学研究范式，同时也带来教育、职业路径和学术体系的结构性挑战。",
-    "url": "https://www.bestblogs.dev/article/b6983b7845?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 智能涌现",
-    "topic": "人工智能",
-    "date": "2026-12-10",
-    "badge": "featured"
+    "badge": "model"
   }
 ]
