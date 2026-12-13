@@ -1,5 +1,14 @@
 [
   {
+    "title": "对谈｜刘擎、许纪霖、周轶君：现在的孩子，眼里还有光吗？",
+    "summary": "三位思想者对谈探讨当代青年\"眼里没光\"的成因，剖析工具理性如何异化教育与人生，主张在 AI 时代重拾\"觉醒意识\"与无用的激情，寻找超越功利的生命之光。",
+    "url": "https://www.bestblogs.dev/article/6fc5b401df?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 163.com",
+    "topic": "生活文化",
+    "date": "2026-12-12",
+    "badge": "tooling"
+  },
+  {
     "title": "实测：AI Agent 从零开发完整后台系统",
     "summary": "作者亲自监督 AI 从零开发完整后台系统，历时 1 小时 40 分钟交付可运行代码，但发现鉴权设计缺陷和登录防计时侧信道失效，最终独立复核得 89 分。",
     "url": "https://www.bestblogs.dev/article/c80180ba13?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
@@ -7,6 +16,24 @@
     "topic": "软件编程",
     "date": "2026-12-12",
     "badge": "agent"
+  },
+  {
+    "title": "把视频生成打到几毛钱一秒，AI 短剧真变成好生意了吗？",
+    "summary": "本文通过实测阿里 HappyWan 模型并结合行业数据，揭示了 AI 短剧虽制作成本骤降但盈利极难、内容严重同质化且面临监管收紧的现状，指出行业正从“低成本铺量”转向“拼质量与审美”的新周期。",
+    "url": "https://www.bestblogs.dev/article/257d5d5d93?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / New API 词元基座",
+    "topic": "商业科技",
+    "date": "2026-12-12",
+    "badge": "model"
+  },
+  {
+    "title": "我们为什么非得借游戏叙旧？——“友尽”游戏热潮下的友情处境",
+    "summary": "在现代都市生活中，受通信技术和游戏规则的塑造，人们非得通过“粗糙”的联机小游戏来重塑和维系老友间的松弛、非功利性叙旧关系，而非依赖高效的线上交流。",
+    "url": "https://www.bestblogs.dev/article/ce5da2ec10?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 澎湃思想市场",
+    "topic": "生活文化",
+    "date": "2026-12-12",
+    "badge": "featured"
   },
   {
     "title": "三星堆青铜神树、太阳形器怎么做出来的？一文读懂",
@@ -18,57 +45,30 @@
     "badge": "featured"
   },
   {
-    "title": "微信业务是如何训练大模型的？一文读懂 GCore 训练框架",
-    "summary": "本文详解了微信团队构建的 GCore 大模型训练框架，阐述了其在算法编排、模型并行、资源调度、设备适配和故障恢复等方面的系统化解决方案，支撑了 AI 问答、小微、小程序小工具、微信小店及图像视频生成等多业务场景的高效训练。",
-    "url": "https://www.bestblogs.dev/article/5bd9b93217?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 腾讯技术工程",
-    "topic": "人工智能",
-    "date": "2026-12-11",
-    "badge": "model"
-  },
-  {
-    "title": "Skill 路由优化实战：基于真实业务请求的 description 自进化",
-    "summary": "本文提出了一套基于归因分析、描述改写、回归验证和经验沉淀的闭环迭代方法，用于优化 Agent Skill 路由描述，最终将开发集路由准确率提升至 91.18%。",
-    "url": "https://www.bestblogs.dev/article/6868dec02a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 大淘宝技术",
-    "topic": "软件编程",
-    "date": "2026-12-11",
-    "badge": "agent"
-  },
-  {
-    "title": "行星诞生之初：尘埃如何在“风浪”中聚集？",
-    "summary": "文章通过高分辨率数值模拟阐明，在盘风、湍流和磁场共同作用的原行星盘环境中，尘埃仍能聚集成高密度团块，为后续星子形成提供条件。",
-    "url": "https://www.bestblogs.dev/article/04a8be6e9b?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 中科院物理所",
-    "topic": "媒体资讯",
-    "date": "2026-12-11",
+    "title": "【方略】方三文对话璞桥资产创始人曹名长：从概率出发，买高性价比的公司",
+    "summary": "璞桥资产创始人曹名长分享了其基于低估值和高性价比的投资理念，强调长期持有应以实现预期收益率为目标，而非盲目追求股价上涨。",
+    "url": "https://www.bestblogs.dev/article/e83cc5d8be?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 雪球",
+    "topic": "投资财经",
+    "date": "2026-12-12",
     "badge": "featured"
   },
   {
-    "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
-    "summary": "AI 模型破解椭圆曲线加密算法，将 P-256 安全性从 128 位降至 85 位，引发行业紧急过渡到后量子密码的警觉，揭示密码学在 AI 时代的重大挑战。",
-    "url": "https://www.bestblogs.dev/article/e684ccc38c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 阮一峰",
-    "topic": "软件编程",
-    "date": "2026-12-10",
-    "badge": "model"
+    "title": "人为什么要去做一件可能让自己丧命的事？",
+    "summary": "本文通过记录滑雪登山家吉姆·莫里森、希拉莉·尼尔森以及导演金国威等人挑战珠峰北壁霍恩拜因沟的历史性滑降历程，深度剖析了极限运动员在经历至亲离世的巨大悲痛后，对人生意义、极限冒险风险与个人命运的艰难追问与自我救赎。",
+    "url": "https://www.bestblogs.dev/article/d7e98037c8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 人物",
+    "topic": "生活文化",
+    "date": "2026-12-12",
+    "badge": "featured"
   },
   {
-    "title": "让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践",
-    "summary": "文章介绍了美团通过构建搜索运营本体（Ontology），让 Agent 理解业务数据，实现从取数到分析的自动化，并搭建分层评测体系驱动持续优化。",
-    "url": "https://www.bestblogs.dev/article/a9e704a616?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 美团 · 技术团队",
-    "topic": "人工智能",
-    "date": "2026-12-10",
-    "badge": "agent"
-  },
-  {
-    "title": "The tradeoffs of small AI for development",
-    "summary": "文章从 AI 计算扩张规律出发，系统分析小型 AI 在发展中国家的三种定义（模型规模、任务范围、连接需求）及其权衡，为决策者提供基于约束条件的选择框架。",
-    "url": "https://www.bestblogs.dev/article/c498533636?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / blogs.worldbank.org",
-    "topic": "人工智能",
-    "date": "2026-12-10",
-    "badge": "model"
+    "title": "主品类搜索量跌了 2/3，最先喊停工厂的竟然是 AI",
+    "summary": "以义乌优克拉的实战案例为例，文章展示了如何利用 AI 数字员工和数据库，从被动跟风转向主动风险预警和商机发现，实现从工具到结果驱动的业务转型。",
+    "url": "https://www.bestblogs.dev/article/48138360ab?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 见实",
+    "topic": "商业科技",
+    "date": "2026-12-12",
+    "badge": "tooling"
   }
 ]
