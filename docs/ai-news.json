@@ -1,74 +1,74 @@
 [
   {
-    "title": "对谈｜刘擎、许纪霖、周轶君：现在的孩子，眼里还有光吗？",
-    "summary": "三位思想者对谈探讨当代青年\"眼里没光\"的成因，剖析工具理性如何异化教育与人生，主张在 AI 时代重拾\"觉醒意识\"与无用的激情，寻找超越功利的生命之光。",
-    "url": "https://www.bestblogs.dev/article/6fc5b401df?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 163.com",
-    "topic": "生活文化",
-    "date": "2026-12-12",
-    "badge": "tooling"
-  },
-  {
-    "title": "实测：AI Agent 从零开发完整后台系统",
-    "summary": "作者亲自监督 AI 从零开发完整后台系统，历时 1 小时 40 分钟交付可运行代码，但发现鉴权设计缺陷和登录防计时侧信道失效，最终独立复核得 89 分。",
-    "url": "https://www.bestblogs.dev/article/c80180ba13?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 技术派罗恩",
-    "topic": "软件编程",
-    "date": "2026-12-12",
-    "badge": "agent"
-  },
-  {
-    "title": "把视频生成打到几毛钱一秒，AI 短剧真变成好生意了吗？",
-    "summary": "本文通过实测阿里 HappyWan 模型并结合行业数据，揭示了 AI 短剧虽制作成本骤降但盈利极难、内容严重同质化且面临监管收紧的现状，指出行业正从“低成本铺量”转向“拼质量与审美”的新周期。",
-    "url": "https://www.bestblogs.dev/article/257d5d5d93?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / New API 词元基座",
-    "topic": "商业科技",
-    "date": "2026-12-12",
+    "title": "腾讯混元发布 Hy ASR 3.0：听清每一句、听懂话中意",
+    "summary": "腾讯混元发布 Hy ASR 3.0 语音识别模型，聚焦真实场景识别，提升通用精度、语境辨词、乡音理解和复杂环境适应能力，支持 9 大汉语方言并提供分档热词增强。",
+    "url": "https://www.bestblogs.dev/article/5f2d29f031?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 腾讯混元",
+    "topic": "人工智能",
+    "date": "2026-12-14",
     "badge": "model"
   },
   {
-    "title": "我们为什么非得借游戏叙旧？——“友尽”游戏热潮下的友情处境",
-    "summary": "在现代都市生活中，受通信技术和游戏规则的塑造，人们非得通过“粗糙”的联机小游戏来重塑和维系老友间的松弛、非功利性叙旧关系，而非依赖高效的线上交流。",
-    "url": "https://www.bestblogs.dev/article/ce5da2ec10?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 澎湃思想市场",
-    "topic": "生活文化",
-    "date": "2026-12-12",
+    "title": "大家都在用 AI 写代码，我们却用 AI 删掉了 30 万行代码",
+    "summary": "文章介绍了腾讯广告技术团队构建的 AI Agent 流程，将代码治理系统化，通过定时扫描、统一评分模型和分级执行，最终在素材库后端工程中下线约 30 万行代码，显著提升架构健康度和降低代码冗余。",
+    "url": "https://www.bestblogs.dev/article/e2f0bd7b03?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 腾讯技术工程",
+    "topic": "软件编程",
+    "date": "2026-12-14",
+    "badge": "agent"
+  },
+  {
+    "title": "手猫推荐策略 Agent 的 RSI 框架设计与实践",
+    "summary": "本文介绍了手猫推荐系统基于 RSI（递归自改进）框架的策略 Agent，通过闭环迭代机制实现策略自动生成、离线影子评测与线上 AB 验证，显著降低人工调控成本并提升发现性等多目标收益。",
+    "url": "https://www.bestblogs.dev/article/ec568e2f69?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 大淘宝技术",
+    "topic": "软件编程",
+    "date": "2026-12-14",
+    "badge": "agent"
+  },
+  {
+    "title": "一个必答题：2027 年，还缺算力吗？",
+    "summary": "文章分析了 2027 年算力供需格局，指出尽管 GPU 与 ASIC 份额变化、供应链瓶颈（先进制程、CoWoS、存储、电力）加剧，但算力仍将短缺，重点转向更高的 token 效率和成本控制。",
+    "url": "https://www.bestblogs.dev/article/98fabbfdfa?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 腾讯科技",
+    "topic": "人工智能",
+    "date": "2026-12-13",
     "badge": "featured"
   },
   {
-    "title": "三星堆青铜神树、太阳形器怎么做出来的？一文读懂",
-    "summary": "本文通过对三星堆青铜神树、太阳形器等实物的分析，阐释了三星堆青铜器采用的焊接技术（以铜焊为主）与殷墟铸接技术的差异，探讨了技术选择背后的功能需求和文化内涵。",
-    "url": "https://www.bestblogs.dev/article/9c8d95b608?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 人民日报",
-    "topic": "媒体资讯",
-    "date": "2026-12-12",
+    "title": "M4 作者解读｜MiniMax Sparse Attention 2：从硬件第一性原理到超长上下文训推与 Agent RL 系统",
+    "summary": "本文系统阐述了 MiniMax 团队推出的稀疏注意力架构 MSA2 及其配套训推系统，围绕硬件第一性原理设计，实现了超长上下文训练推理效率的显著提升，并提出了面向 RL 的 Tree-MSA 方案以处理多轮 Agent 轨迹中的分支重复问题。",
+    "url": "https://www.bestblogs.dev/article/952f8a36d5?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 青稞AI",
+    "topic": "人工智能",
+    "date": "2026-12-13",
+    "badge": "agent"
+  },
+  {
+    "title": "对话王若宸：OpenAI 的 20 个月后，我更相信创业公司才能做成物理 AI",
+    "summary": "本文采访了王若宸，回顾其在 OpenAI 的 20 个月职业生涯，探讨物理 AI 创业的全栈挑战、训练方法创新及其对 AI 行业发展的思考。",
+    "url": "https://www.bestblogs.dev/article/42ebf32b49?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 晚点LatePost",
+    "topic": "人工智能",
+    "date": "2026-12-13",
     "badge": "featured"
   },
   {
-    "title": "【方略】方三文对话璞桥资产创始人曹名长：从概率出发，买高性价比的公司",
-    "summary": "璞桥资产创始人曹名长分享了其基于低估值和高性价比的投资理念，强调长期持有应以实现预期收益率为目标，而非盲目追求股价上涨。",
-    "url": "https://www.bestblogs.dev/article/e83cc5d8be?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 雪球",
-    "topic": "投资财经",
-    "date": "2026-12-12",
-    "badge": "featured"
+    "title": "从\"柏拉图表征\"看 GPT‑6.3 Astra 原生多模态原理",
+    "summary": "本文结合 OpenAI GPT-6.3 Astra 的原生多模态演示，从柏拉图表征假说、人脑 fMRI 实验、Yann LeCun 的 JEPA 理论及数理认知框架出发，深入探讨了不同模态为何能通过一次旋转在共享空间中对齐并形成智能。",
+    "url": "https://www.bestblogs.dev/article/3cfd0a1578?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 清熙",
+    "topic": "人工智能",
+    "date": "2026-12-13",
+    "badge": "model"
   },
   {
-    "title": "人为什么要去做一件可能让自己丧命的事？",
-    "summary": "本文通过记录滑雪登山家吉姆·莫里森、希拉莉·尼尔森以及导演金国威等人挑战珠峰北壁霍恩拜因沟的历史性滑降历程，深度剖析了极限运动员在经历至亲离世的巨大悲痛后，对人生意义、极限冒险风险与个人命运的艰难追问与自我救赎。",
-    "url": "https://www.bestblogs.dev/article/d7e98037c8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 人物",
-    "topic": "生活文化",
-    "date": "2026-12-12",
-    "badge": "featured"
-  },
-  {
-    "title": "主品类搜索量跌了 2/3，最先喊停工厂的竟然是 AI",
-    "summary": "以义乌优克拉的实战案例为例，文章展示了如何利用 AI 数字员工和数据库，从被动跟风转向主动风险预警和商机发现，实现从工具到结果驱动的业务转型。",
-    "url": "https://www.bestblogs.dev/article/48138360ab?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 见实",
-    "topic": "商业科技",
-    "date": "2026-12-12",
+    "title": "openJiuwen CoRSI 首发 FAST-Evolve：提出「三权分立」理念，刷新算法进化多项 SOTA",
+    "summary": "openJiuwen CoRSI 推出的 FAST-Evolve 智能体工具链提出「三权分立」理念，通过 Structured Governance、Open Proposal、Protected Judgment 三层独立决策，显著降低 Token 成本（比 CORAL-4 低 64%），在 Math、ADRS、Frontier-CS 等基准上刷新 SOTA，并成功验证在鸿蒙和昇腾业务中的实际性能提升。",
+    "url": "https://www.bestblogs.dev/article/8a30854d65?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / InfoQ 中文",
+    "topic": "人工智能",
+    "date": "2026-12-13",
     "badge": "tooling"
   }
 ]
