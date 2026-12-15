@@ -1,74 +1,74 @@
 [
   {
-    "title": "腾讯混元发布 Hy ASR 3.0：听清每一句、听懂话中意",
-    "summary": "腾讯混元发布 Hy ASR 3.0 语音识别模型，聚焦真实场景识别，提升通用精度、语境辨词、乡音理解和复杂环境适应能力，支持 9 大汉语方言并提供分档热词增强。",
-    "url": "https://www.bestblogs.dev/article/5f2d29f031?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 腾讯混元",
+    "title": "MCP Server 供应链安全实测：签名、哈希与工具授权",
+    "summary": "本文通过 86 项有界实验，验证了 MCP Server 的供应链安全机制，包括清单验签、pip 哈希校验、stdio 启动准入、工具授权撤销及有限资源隔离，揭示了启动前准入与运行时约束的独立性。",
+    "url": "https://www.bestblogs.dev/article/d389c9cc8a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / XBSTACK Insights",
     "topic": "人工智能",
-    "date": "2026-12-14",
-    "badge": "model"
-  },
-  {
-    "title": "大家都在用 AI 写代码，我们却用 AI 删掉了 30 万行代码",
-    "summary": "文章介绍了腾讯广告技术团队构建的 AI Agent 流程，将代码治理系统化，通过定时扫描、统一评分模型和分级执行，最终在素材库后端工程中下线约 30 万行代码，显著提升架构健康度和降低代码冗余。",
-    "url": "https://www.bestblogs.dev/article/e2f0bd7b03?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 腾讯技术工程",
-    "topic": "软件编程",
-    "date": "2026-12-14",
-    "badge": "agent"
-  },
-  {
-    "title": "手猫推荐策略 Agent 的 RSI 框架设计与实践",
-    "summary": "本文介绍了手猫推荐系统基于 RSI（递归自改进）框架的策略 Agent，通过闭环迭代机制实现策略自动生成、离线影子评测与线上 AB 验证，显著降低人工调控成本并提升发现性等多目标收益。",
-    "url": "https://www.bestblogs.dev/article/ec568e2f69?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 大淘宝技术",
-    "topic": "软件编程",
-    "date": "2026-12-14",
-    "badge": "agent"
-  },
-  {
-    "title": "一个必答题：2027 年，还缺算力吗？",
-    "summary": "文章分析了 2027 年算力供需格局，指出尽管 GPU 与 ASIC 份额变化、供应链瓶颈（先进制程、CoWoS、存储、电力）加剧，但算力仍将短缺，重点转向更高的 token 效率和成本控制。",
-    "url": "https://www.bestblogs.dev/article/98fabbfdfa?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 腾讯科技",
-    "topic": "人工智能",
-    "date": "2026-12-13",
-    "badge": "featured"
-  },
-  {
-    "title": "M4 作者解读｜MiniMax Sparse Attention 2：从硬件第一性原理到超长上下文训推与 Agent RL 系统",
-    "summary": "本文系统阐述了 MiniMax 团队推出的稀疏注意力架构 MSA2 及其配套训推系统，围绕硬件第一性原理设计，实现了超长上下文训练推理效率的显著提升，并提出了面向 RL 的 Tree-MSA 方案以处理多轮 Agent 轨迹中的分支重复问题。",
-    "url": "https://www.bestblogs.dev/article/952f8a36d5?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 青稞AI",
-    "topic": "人工智能",
-    "date": "2026-12-13",
-    "badge": "agent"
-  },
-  {
-    "title": "对话王若宸：OpenAI 的 20 个月后，我更相信创业公司才能做成物理 AI",
-    "summary": "本文采访了王若宸，回顾其在 OpenAI 的 20 个月职业生涯，探讨物理 AI 创业的全栈挑战、训练方法创新及其对 AI 行业发展的思考。",
-    "url": "https://www.bestblogs.dev/article/42ebf32b49?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 晚点LatePost",
-    "topic": "人工智能",
-    "date": "2026-12-13",
-    "badge": "featured"
-  },
-  {
-    "title": "从\"柏拉图表征\"看 GPT‑6.3 Astra 原生多模态原理",
-    "summary": "本文结合 OpenAI GPT-6.3 Astra 的原生多模态演示，从柏拉图表征假说、人脑 fMRI 实验、Yann LeCun 的 JEPA 理论及数理认知框架出发，深入探讨了不同模态为何能通过一次旋转在共享空间中对齐并形成智能。",
-    "url": "https://www.bestblogs.dev/article/3cfd0a1578?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 清熙",
-    "topic": "人工智能",
-    "date": "2026-12-13",
-    "badge": "model"
-  },
-  {
-    "title": "openJiuwen CoRSI 首发 FAST-Evolve：提出「三权分立」理念，刷新算法进化多项 SOTA",
-    "summary": "openJiuwen CoRSI 推出的 FAST-Evolve 智能体工具链提出「三权分立」理念，通过 Structured Governance、Open Proposal、Protected Judgment 三层独立决策，显著降低 Token 成本（比 CORAL-4 低 64%），在 Math、ADRS、Frontier-CS 等基准上刷新 SOTA，并成功验证在鸿蒙和昇腾业务中的实际性能提升。",
-    "url": "https://www.bestblogs.dev/article/8a30854d65?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / InfoQ 中文",
-    "topic": "人工智能",
-    "date": "2026-12-13",
+    "date": "2026-12-15",
     "badge": "tooling"
+  },
+  {
+    "title": "GPT-6.3 Astra 有多「惨绝人寰」，让《黑神话》制作人都「怀疑人生」？",
+    "summary": "本文通过 GPT-6.3 Astra 的实测案例，揭示了大语言模型在视频、3D、游戏等创作领域的“许愿式”能力爆发，以及这种技术平权化带来的价值重构与社会影响。",
+    "url": "https://www.bestblogs.dev/article/8d3963b884?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 彭海星",
+    "topic": "人工智能",
+    "date": "2026-12-15",
+    "badge": "model"
+  },
+  {
+    "title": "为什么苹果搞 AI 不积极？苹果 CEO 特努斯回应一切",
+    "summary": "本文通过采访苹果新任 CEO 特努斯，阐释了苹果在 AI 领域的策略：以用户需求为出发点，将 AI 深度融入已有产品中，同时让苹果设备成为多种 AI 应用的优选平台，强调隐私安全与产品体验的平衡。",
+    "url": "https://www.bestblogs.dev/article/24be8d7124?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 郑廷旭",
+    "topic": "人工智能",
+    "date": "2026-12-15",
+    "badge": "featured"
+  },
+  {
+    "title": "习近平会见法国总统马克龙",
+    "summary": "习近平在迈阿密会见法国总统马克龙，聚焦中法关系稳健发展、加强中欧合作及共同应对人工智能治理、能源安全等全球性挑战。",
+    "url": "https://www.bestblogs.dev/article/e89534fd00?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 新华社",
+    "topic": "媒体资讯",
+    "date": "2026-12-15",
+    "badge": "featured"
+  },
+  {
+    "title": "生成时长卷到 45 秒后，可灵 4.5 Preview 决定先拼「真演技」和「大场面」",
+    "summary": "本文评测了可灵 AI 推出的 Kling 4.5 Preview 视频模型，重点考察其在 45 秒时长下的动作戏、角色表演和长镜头调度能力，验证了其在 AI 视频生成中的 SOTA 水平。",
+    "url": "https://www.bestblogs.dev/article/aa2b829951?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 李超凡",
+    "topic": "人工智能",
+    "date": "2026-12-15",
+    "badge": "model"
+  },
+  {
+    "title": "《时代》年度人物的事，能叫偷书吗？",
+    "summary": "本文批判性地剖析了 Anthropic CEO 达里奥·阿莫代伊在音乐版权诉讼中被证实大量使用盗版书籍用于 AI 训练，揭露了其以「人本主义」为名的 AI 公司在实践中对知识创作者权利的剥夺与技术哲学下的异化问题。",
+    "url": "https://www.bestblogs.dev/article/7f78018783?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 马扶摇",
+    "topic": "人工智能",
+    "date": "2026-12-15",
+    "badge": "featured"
+  },
+  {
+    "title": "刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿式编程再进化",
+    "summary": "DeepSeek 发布全新 V4.1 Flash 模型，采用华为昇腾 950DT 联合训练，重点提升电脑操作智能体能力、许愿式编程和模型递归自我改进，标志着国产算力在大模型训练中的突破性应用。",
+    "url": "https://www.bestblogs.dev/article/7e709052f4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 山宗",
+    "topic": "人工智能",
+    "date": "2026-12-14",
+    "badge": "model"
+  },
+  {
+    "title": "习近平出席二十国集团领导人第二十一次峰会并发表重要讲话",
+    "summary": "习近平出席二十国集团峰会并发表题为《建设合作伙伴关系 促进世界经济增长》的重要讲话，提出坚持经济政策主权、加强政策协调、反保护主义、拓展合作共赢的全球增长路径。",
+    "url": "https://www.bestblogs.dev/article/7741d404dd?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 人民日报",
+    "topic": "媒体资讯",
+    "date": "2026-12-14",
+    "badge": "featured"
   }
 ]
