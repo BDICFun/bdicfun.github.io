@@ -1,74 +1,74 @@
 [
   {
-    "title": "JEPA 世界模型是什么？孙俊涵声明与机器人未来 | AI - XBSTACK",
-    "summary": "本文梳理了 JEPA 世界模型技术原理、孙俊涵的声明及其社区反馈，结合 SADL 与 INTACT 的最新进展，阐释表征坍塌问题、直接动作生成方法及独立验证结果，分析其在机器人、养老等应用中的技术边界。",
-    "url": "https://www.bestblogs.dev/article/6f1d0630db?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / XBSTACK Insights",
-    "topic": "人工智能",
-    "date": "2026-12-16",
-    "badge": "model"
-  },
-  {
-    "title": "SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化",
-    "summary": "美团针对搜推场景 SLM 推理设计了基于静态 DAG 的有界生成负载引擎，通过 AOTInductor 编译、Packed Prefill、请求内 K/V 共享及选择性 FP8 等优化，在 20ms 延迟约束下实现较 SGLang 10 倍吞吐提升。",
-    "url": "https://www.bestblogs.dev/article/476ffae45e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 美团 · 技术团队",
-    "topic": "软件编程",
-    "date": "2026-12-16",
-    "badge": "tooling"
-  },
-  {
-    "title": "Cov-EPLB 如何在 vLLM 中均衡 MoE 专家负载",
-    "summary": "文章介绍了 Cov-EPLB 技术，通过加载时分散放置专家和在线感知协方差交换专家，在 vLLM 中均衡混合专家模型的专家负载，提升推理吞吐量。",
-    "url": "https://www.bestblogs.dev/article/58d85e3a98?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / vLLM",
-    "topic": "人工智能",
-    "date": "2026-12-16",
-    "badge": "model"
-  },
-  {
-    "title": "多奖励强化学习，一定要加权求和吗？Harmony：和而不同",
-    "summary": "本文提出了一种无需权重的多奖励强化学习方法 Harmony，通过组内百分位、百分位相乘和正态分数三步计算 advantage，避免加权求和的固定汇率假设，并在文生图和语言模型实验中验证了其优越性。",
-    "url": "https://www.bestblogs.dev/article/8fe2abdb57?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 青稞AI",
-    "topic": "人工智能",
-    "date": "2026-12-15",
-    "badge": "model"
-  },
-  {
-    "title": "EMNLP 2026 | 让两个 AI「左右互搏」，1.7B 中文安全护栏击败 27B",
-    "summary": "清华大学与哈尔滨工业大学合作提出的 CHILLGuard，通过细粒度风险体系、海量数据构建和生成器-分类器协同训练框架，显著提升了中文内容安全护栏对隐晦规避表达的识别能力，1.7B 模型在 CHILLGuardTest 上 F1 达 82.72，超越多数大型基线模型。",
-    "url": "https://www.bestblogs.dev/article/c96a0201cf?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / PaperWeekly",
-    "topic": "人工智能",
-    "date": "2026-12-15",
-    "badge": "model"
-  },
-  {
-    "title": "几十万行 Excel 的 LLM 批处理：用 Codex 搭一条可恢复、可观测的本地流水线",
-    "summary": "文章复盘用 Codex 将模糊业务意图翻译为可恢复、可观测的本地 Python 流水线，处理几十万行 Excel 的 LLM 批处理，强调分片、checkpoint、字段契约与跨分片去重等工程机制。",
-    "url": "https://www.bestblogs.dev/article/61444f967a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 京东技术",
-    "topic": "软件编程",
-    "date": "2026-12-15",
-    "badge": "model"
-  },
-  {
-    "title": "错失 TGA，但逆势而行的《孤山独影》赢得了玩家",
-    "summary": "本文通过采访《孤山独影》开发团队 The Game Bakers，揭示了该款以攀岩为核心玩法、强烈情绪体验和独立自发的商业模式如何在 AI 冲击的独立游戏时代逆势获得 50 万销量、94%好评并入选 TGA 最佳独立游戏提名。",
-    "url": "https://www.bestblogs.dev/article/fb4f34d6f4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 36氪",
-    "topic": "人工智能",
-    "date": "2026-12-15",
+    "title": "“艺术名品”美育公开课 No.107｜八大山人《鱼鸟图卷》导览",
+    "summary": "本文通过解读八大山人《鱼鸟图卷》，阐释其笔墨技法、怪诞构图及“善化”哲学，揭示宋代文人画中庄子思想的视觉化表达及其人生哲思。",
+    "url": "https://www.bestblogs.dev/article/2c42a98b7b?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 中国美术学院艺术人文学院",
+    "topic": "生活文化",
+    "date": "2026-12-17",
     "badge": "featured"
   },
   {
-    "title": "休闲学的哲学根基、非遗资源与当代实践——庞学铨教授访谈",
-    "summary": "庞学铨教授访谈阐述了休闲学的哲学根基、非遗资源及当代实践，强调休闲作为生活哲学的价值与传统文化的融合。",
-    "url": "https://www.bestblogs.dev/article/f6485dc2be?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 浙大休闲学",
+    "title": "机器人学会干活，竟用了 0 条真机示范数据！自变量的秘密武器是「赛博蟹钳」",
+    "summary": "自变量通过 XRZero-G1 方案实现无需真机示范，仅靠人类穿戴设备录制的动作数据，就能训练出在多种不同机器人上都能执行的全身移动操作策略，显著提升了具身智能的跨本体迁移能力。",
+    "url": "https://www.bestblogs.dev/article/fedd863c0f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 李超凡",
+    "topic": "人工智能",
+    "date": "2026-12-17",
+    "badge": "featured"
+  },
+  {
+    "title": "从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？",
+    "summary": "文章详述了 AI 编程工具 Kiro 从 IDE 向 Agentic 工程系统演进的历程，探讨了多 Agent 协作、跨端记忆共享、代码审查以及企业治理等前沿实践。",
+    "url": "https://www.bestblogs.dev/article/fbd5b31128?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / finance.sina.cn",
+    "topic": "人工智能",
+    "date": "2026-12-16",
+    "badge": "agent"
+  },
+  {
+    "title": "专题·原创 | 生成合成内容安全治理的制度演进与完善路径",
+    "summary": "文章系统梳理了生成式人工智能内容安全治理的制度演进脉络，分析了治理闭环中的六大结构性薄弱环节，并提出构建\"事前---事中---事后\"闭环的治理路径。",
+    "url": "https://www.bestblogs.dev/article/67d60ba88f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 中国信息安全",
+    "topic": "人工智能",
+    "date": "2026-12-16",
+    "badge": "featured"
+  },
+  {
+    "title": "AI Agent 上下文越聊越长？我给 Agent 腾出了 4 万 Token｜得物技术",
+    "summary": "本文介绍了 Live Compact，一种基于 Node.js 的本地代理层压缩引擎，通过四段式机制（分段护头、指纹账本、零幻觉摘要、备份回召）实现 AI Agent 上下文压缩，实测在 6 轮大文件审计中将输入 Token 减少 30.7%，末轮窗口压降 43.8%，且保持跨轮记忆准确率 100%。",
+    "url": "https://www.bestblogs.dev/article/12c1cfed1c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 得物技术",
+    "topic": "软件编程",
+    "date": "2026-12-16",
+    "badge": "agent"
+  },
+  {
+    "title": "System One 决策模型拆解——从“能选对”到“概率敢用”",
+    "summary": "本文拆解了 System One 决策模型的核心设计，包括多智能体 RSI 自进化实践、Kev、JevAny、JEV-27B-VL 三个代表项目的技术细节，以及将多模态内容判定任务迁移到 System One 的实践案例。",
+    "url": "https://www.bestblogs.dev/article/6ba1cbfea2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 百度Geek说",
+    "topic": "人工智能",
+    "date": "2026-12-16",
+    "badge": "model"
+  },
+  {
+    "title": "机器人的能力开始拆分出售",
+    "summary": "具身智能模型正从绑定于机器人硬件，向独立于本体的 API 服务模式转变，外卖模型能力成为降低研发成本的新选择。",
+    "url": "https://www.bestblogs.dev/article/ad59ba1880?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 吕哲彤",
+    "topic": "人工智能",
+    "date": "2026-12-16",
+    "badge": "model"
+  },
+  {
+    "title": "有关后量子加密，你值得了解的这些事",
+    "summary": "本文通过银行 HTTPS 通信场景，系统阐释后量子密码学的迁移必要性，解释前向保密、Harvest Now Decrypt Later 威胁，介绍混合密钥交换 X25519MLKEM768 及其在浏览器、SSH、证书等场景的实际应用，为普通用户梳理量子计算时代的网络安全应对策略。",
+    "url": "https://www.bestblogs.dev/article/02c8065dca?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 广陵止息",
     "topic": "商业科技",
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "badge": "featured"
   }
 ]
