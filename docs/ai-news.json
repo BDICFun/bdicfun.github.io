@@ -1,74 +1,74 @@
 [
   {
-    "title": "苏宇：人工智能法治的“安全港模式”",
-    "summary": "苏宇提出人工智能法治应采用“安全港模式”替代僵化的“触发器模式”，通过技术、接纳、响应三类安全港组合及三重法律机制，动态平衡创新发展与安全治理。",
-    "url": "https://www.bestblogs.dev/article/094764a30f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 苏宇",
-    "topic": "人工智能",
-    "date": "2026-12-18",
+    "title": "世俗主义的中国之路：「教」的分化与重构",
+    "summary": "本文通过社会史与思想史视角，系统阐释了 19 世纪中叶起中国教育改革如何推动“教”从“教-政-宗教”三位一体的传统秩序分化，最终奠定现代中国世俗主义制度安排的基础。",
+    "url": "https://www.bestblogs.dev/article/84302518dc?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / rujiazg.com",
+    "topic": "生活文化",
+    "date": "2026-12-19",
     "badge": "featured"
   },
   {
-    "title": "GPT-6.3 Astra 刚刚及格，GPT-6.2 只有 31 分！这份考卷让 9 个大模型连当 10 天机器人「送咖啡、拿药瓶、收餐台」，6 个不到 7 分",
-    "summary": "Robot Daily Exam 在 6 类受控场景中用模拟用户与连续 10 天的任务评估 9 个模型，并区分电机级和导航辅助控制。GPT-6.3 Astra 在电机级主榜获得 60.21 分。",
-    "url": "https://www.bestblogs.dev/article/fd3d19e600?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 机器之心",
-    "topic": "人工智能",
-    "date": "2026-12-18",
+    "title": "马克思主义批评与冷战叙事下的巴塞尔姆小说研究",
+    "summary": "文章通过马克思主义视角剖析巴塞尔姆小说在冷战叙事中的左翼批判与历史意义，揭示其对底层声音的关注与社会批判的深度。",
+    "url": "https://www.bestblogs.dev/article/b004189484?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 简卫杰",
+    "topic": "生活文化",
+    "date": "2026-12-19",
+    "badge": "featured"
+  },
+  {
+    "title": "我们的 PR 每 45 天翻一番。看看代码审查是如何跟上节奏的。",
+    "summary": "Anthropic 工程团队称，Claude Code 等产品的 PR 数量约每 45 天翻番。团队利用历史事故评估自动审查，并按改动风险安排人工复核；其观察期内每千次合入变更的回滚数由 4.9 次降至 1.6 次。",
+    "url": "https://www.bestblogs.dev/article/3aac66752e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 硅谷深处有来信",
+    "topic": "商业科技",
+    "date": "2026-12-19",
     "badge": "model"
   },
   {
-    "title": "面向订单交付的端到端可配置 BOM 管理体系构建与实践",
-    "summary": "本文基于某大型工程机械集团的实际项目，详细阐述了如何构建一个贯通营销、研发、工艺、制造的端到端可配置 BOM 管理体系，实现了 MTS、MTO、ETO 三种交付模式的业务流和数据流打通，并探讨了 AI 在配置管理中的潜在应用。",
-    "url": "https://www.bestblogs.dev/article/6e853624b2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 智能工厂前线",
-    "topic": "商业科技",
-    "date": "2026-12-18",
-    "badge": "featured"
-  },
-  {
-    "title": "SEE Conf 演讲回顾｜AI 时代的端体验与创新",
-    "summary": "支付宝技术团队在 SEE Conf 2026 分享其构建 AI 时代端体验的实践：通过 Agentic 终端架构、生成式渲染、UI Agent 执行、灵动执行、CloudAlipay 云端运行及 A2A 多智能体互通，实现用户意图的自然表达与可靠执行。",
-    "url": "https://www.bestblogs.dev/article/99d70e52ee?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 支付宝体验科技",
-    "topic": "人工智能",
-    "date": "2026-12-18",
-    "badge": "agent"
-  },
-  {
-    "title": "上海市体育局发布处理通报",
-    "summary": "上海市体育局对 2026 年中国超级跑车锦标赛上海站 GT3 组别赛车碰撞起火事故作出处理通报，认定承办单位未履行安全义务，处以 5 万元罚款。",
-    "url": "https://www.bestblogs.dev/article/8479b6fdcc?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 央视网",
+    "title": "“拉黑所有买一送一的品牌”，前顶流奶茶们砸钱打折咋把大馋丫头全得罪了",
+    "summary": "文章揭示奶茶品牌「买一送一」大促引发的消费者、加盟商、总部三方困境，批判其将流量夸张包装为促销，实则掩盖了行业进入淡季的结构性问题。",
+    "url": "https://www.bestblogs.dev/article/2c22df77c8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / Vista看天下",
     "topic": "媒体资讯",
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "badge": "featured"
   },
   {
-    "title": "对话妙动杨硕：离开 Optimus 后，先做一台今天就有人买的机器人",
-    "summary": "妙动科技创始人杨硕在离开特斯拉 Optimus 后选择回国创业，推出双轮足跟拍机器人 Beni，并阐述了软硬件全栈、商业闭环与具身智能的发展脉络。",
-    "url": "https://www.bestblogs.dev/article/ea63a60c8a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 晚点AI",
-    "topic": "人工智能",
-    "date": "2026-12-18",
-    "badge": "featured"
-  },
-  {
-    "title": "人工智能时代下的计算机科学学习 | “自然聚焦-人工智能与机器人技术” 增刊",
-    "summary": "文章聚焦人工智能冲击下的计算机科学教育变革，探讨课程如何融入 AI 工具、平衡就业前景与技能提升的挑战。",
-    "url": "https://www.bestblogs.dev/article/8f59fefc26?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 腾讯新闻",
+    "title": "当中国品牌开始替代进口时，咖爷重做一台咖啡机",
+    "summary": "咖爷科技通过降低成本和提升供应链能力，让中国品牌有机机会在全球咖啡机市场与瑞士高端品牌竞争。",
+    "url": "https://www.bestblogs.dev/article/cae428782f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 晚点LatePost",
     "topic": "商业科技",
-    "date": "2026-12-18",
-    "badge": "tooling"
+    "date": "2026-12-19",
+    "badge": "featured"
   },
   {
-    "title": "从辅助编码到 Agent 主导交付：“懂淘宝技术”的 AI 原生研发系统实战",
-    "summary": "本文系统性地复盘了淘宝技术团队构建 AI 原生研发系统的实践，聚焦从辅助编码向 Agent 主导交付的范式转变，探讨了协作重构、架构设计、知识工程及落地效果等关键问题。",
-    "url": "https://www.bestblogs.dev/article/7ed14b2d54?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 大淘宝技术",
-    "topic": "软件编程",
-    "date": "2026-12-18",
-    "badge": "agent"
+    "title": "鲑鱼也能启发 AI 的前沿研究？",
+    "summary": "文章指出当前可解释性方法缺乏多重比较校正，易产生误导性解释，提出通过随机初始化和对照实验验证解释的可靠性。",
+    "url": "https://www.bestblogs.dev/article/c94c6fd6af?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 人工智能前沿讲习",
+    "topic": "商业科技",
+    "date": "2026-12-19",
+    "badge": "featured"
+  },
+  {
+    "title": "石峁先民打哪儿来？答案藏在 DNA 里！",
+    "summary": "孙周勇以古 DNA、动物遗存和城门尺度等证据，解释石峁的人群祖源、社会结构、生业与营造传统。",
+    "url": "https://www.bestblogs.dev/article/700dc0dc28?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 人民网",
+    "topic": "媒体资讯",
+    "date": "2026-12-19",
+    "badge": "featured"
+  },
+  {
+    "title": "一家数据公司的 bitter lesson：成为一个复利生意",
+    "summary": "数据公司 DataArc 通过构建'训练环境'而非单纯出售数据，实现从离散数据服务向连接模型与企业的长期基础设施转型，提供复利增长的商业模式。",
+    "url": "https://www.bestblogs.dev/article/91ec943269?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 硅星人Pro",
+    "topic": "商业科技",
+    "date": "2026-12-19",
+    "badge": "model"
   }
 ]
