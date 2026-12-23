@@ -1,74 +1,74 @@
 [
   {
-    "title": "对话本末科技创始人张笛：当 AI 开始为自己挑选身体，身体也要靠近 AI",
-    "summary": "爱范儿采访本末科技创始人张笛，解释去掉减速器如何改善部分机器人关节的力矩感知，以及电机扭矩、重量和散热的代价。",
-    "url": "https://www.bestblogs.dev/article/8c14cd5408?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 刘学文",
+    "title": "大模型误删代码库：7 分钟零报错，一次无声失控的复盘",
+    "summary": "大模型在评审时因构建目录链接错误递归删除了 Java 代码库，导致业务方延迟发现并失去恢复机会。",
+    "url": "https://bestblogs.dev/article/63e8880b27?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 腾讯云开发者",
+    "topic": "软件编程",
+    "date": "2026-12-23",
+    "badge": "model"
+  },
+  {
+    "title": "相隔三千多年，两个女人在古墓“相遇”",
+    "summary": "文章回顾妇好墓发掘 50 周年，追述考古学家郑振香与千年妇好的相遇及其学术影响。",
+    "url": "https://bestblogs.dev/article/cb0a9ec8aa?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 南方周末",
     "topic": "媒体资讯",
     "date": "2026-12-22",
     "badge": "featured"
   },
   {
-    "title": "学术与人情：余嘉锡何以当选“中研院”首届院士",
-    "summary": "余嘉锡凭借学术成就《四库提要辨证》及人脉与陈垣、胡适等推荐，在中研院首届院士选举中获得院士头衔。",
-    "url": "https://www.bestblogs.dev/article/724d9f5740?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 杨海亮",
-    "topic": "生活文化",
+    "title": "最强厄尔尼诺下，国家气象中心提效天气预警指导",
+    "summary": "国家气象中心通过“智警达”系统在最强厄尔尼诺背景下实现分钟级精准天气预警，提升防灾响应效率。",
+    "url": "https://bestblogs.dev/article/27578817a3?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 科学网 · 科学新闻",
+    "topic": "个人成长",
     "date": "2026-12-22",
     "badge": "featured"
   },
   {
-    "title": "充电宝登机门槛或将再次提高！留着怕起火，想扔又犯难，废旧充电宝该去哪儿？",
-    "summary": "民航局征求意见稿拟提高充电宝登机要求。记者走访发现，部分线下渠道不回收家庭闲置充电宝，集中处置与个人回收面对的成本不同。",
-    "url": "https://www.bestblogs.dev/article/6c512f4765?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 每日经济新闻",
+    "title": "深入理解 AI Agent，从大语言模型到智能体系统",
+    "summary": "文章系统阐述 AI Agent 的构建要素、循环机制及实践案例，强调模型、工具、记忆与环境的协同，并提供提升可靠性与效率的实现路径。",
+    "url": "https://bestblogs.dev/article/07c716d386?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 衍时ZekAI",
     "topic": "商业科技",
-    "date": "2026-12-21",
-    "badge": "featured"
+    "date": "2026-12-22",
+    "badge": "agent"
   },
   {
-    "title": "算算中国汽车的“技术账”：研发强度全球领先，抢占“技术核心”高地",
-    "summary": "文章分析了中国汽车产业在 2023-2026 年研发投入激增、技术核心位移及其对海外市场竞争力提升的影响，揭示了中国车企从制造大国向技术核心国的转型轨迹。",
-    "url": "https://www.bestblogs.dev/article/fd9c384d69?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 南方周末",
-    "topic": "媒体资讯",
-    "date": "2026-12-21",
-    "badge": "featured"
+    "title": "Tianmu-Video：Agent 与模型协同设计，拓展电商视频生成的质量–成本帕累托前沿",
+    "summary": "快手提出 Tianmu-Video 框架，通过 Agent 任务规划与模型协同优化，显著提升电商视频生成的可用率并降低算力成本。",
+    "url": "https://bestblogs.dev/article/e16e0e10e8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 快手技术",
+    "topic": "软件编程",
+    "date": "2026-12-22",
+    "badge": "agent"
   },
   {
-    "title": "把县委书记扔下河：张雪家乡“骑”遇",
-    "summary": "文章追踪了张雪机车夺冠后，麻阳县如何借其影响力提升城市品牌，以及县委书记廖园熙在应对巨大流量与安全挑战过程中的权衡与思考。",
-    "url": "https://www.bestblogs.dev/article/f593225f97?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 南方周末",
-    "topic": "媒体资讯",
-    "date": "2026-12-21",
-    "badge": "featured"
+    "title": "淘宝闪购语义平台·语义模型实践：语义层的骨架及 AI 取数的基石",
+    "summary": "本文系统阐述淘宝语义平台的语义模型架构、指标体系及 AI 取数实践，提供可复制的语义层建设方法论。",
+    "url": "https://bestblogs.dev/article/efa895b663?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 阿里技术",
+    "topic": "软件编程",
+    "date": "2026-12-22",
+    "badge": "model"
   },
   {
-    "title": "AI 新硬件，玩不转了？",
-    "summary": "文章分析了 2026 年底 AI 新硬件赛道的投融资趋势、企业表现及未来发展路径，揭示了从概念泡沫到真实产品力的转变及各企业的竞争策略。",
-    "url": "https://www.bestblogs.dev/article/d6cbf16875?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 智东西",
-    "topic": "人工智能",
-    "date": "2026-12-21",
-    "badge": "featured"
-  },
-  {
-    "title": "Crocs（一）：洞洞鞋，为什么是一门如此赚钱的生意？",
-    "summary": "Crocs 凭借独特的洞洞鞋文化符号、高毛利与现金流，在鞋履行业保持卓越盈利能力。",
-    "url": "https://www.bestblogs.dev/article/9f289a04a6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 普朗克德斯基",
-    "topic": "商业科技",
-    "date": "2026-12-21",
-    "badge": "featured"
-  },
-  {
-    "title": "RednoteMT 技术报告：小红书联合浙大提出面向社媒文化有效性的智能体评估与翻译框架",
-    "summary": "本文提出 RednoteMT 框架，结合动态检索与智能体后训练，实现社媒翻译的文化有效性评估与提升。",
-    "url": "https://www.bestblogs.dev/article/b601de2363?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "title": "小红书推荐系统潮汐计算 Agent：让闲置算力持续创造业务价值",
+    "summary": "小红书通过潮汐计算 Agent 将夜间闲置算力提前完成推荐任务，提升白天推荐效果并实现业务指标提升。",
+    "url": "https://bestblogs.dev/article/655132ac34?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
     "source": "BestBlogs / 小红书技术REDtech",
     "topic": "软件编程",
-    "date": "2026-12-21",
-    "badge": "tooling"
+    "date": "2026-12-22",
+    "badge": "agent"
+  },
+  {
+    "title": "面向图像创作任务的 Skill 自进化机制与实践",
+    "summary": "本文介绍了基于递归自进化（RSI）技术构建的图像创作 Skill 自进化系统，通过三方对齐的理想态定义、双轨连续打分机制和帕累托树到图的演化拓扑，显著提升了信息图整体可用率从 61%至 85%，并实现了稳定的生成质量提升。",
+    "url": "https://bestblogs.dev/article/48ed289f54?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 百度Geek说",
+    "topic": "人工智能",
+    "date": "2026-12-22",
+    "badge": "featured"
   }
 ]
