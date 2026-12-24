@@ -1,74 +1,74 @@
 [
   {
-    "title": "大模型误删代码库：7 分钟零报错，一次无声失控的复盘",
-    "summary": "大模型在评审时因构建目录链接错误递归删除了 Java 代码库，导致业务方延迟发现并失去恢复机会。",
-    "url": "https://bestblogs.dev/article/63e8880b27?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 腾讯云开发者",
-    "topic": "软件编程",
-    "date": "2026-12-23",
-    "badge": "model"
-  },
-  {
-    "title": "相隔三千多年，两个女人在古墓“相遇”",
-    "summary": "文章回顾妇好墓发掘 50 周年，追述考古学家郑振香与千年妇好的相遇及其学术影响。",
-    "url": "https://bestblogs.dev/article/cb0a9ec8aa?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 南方周末",
-    "topic": "媒体资讯",
-    "date": "2026-12-22",
-    "badge": "featured"
-  },
-  {
-    "title": "最强厄尔尼诺下，国家气象中心提效天气预警指导",
-    "summary": "国家气象中心通过“智警达”系统在最强厄尔尼诺背景下实现分钟级精准天气预警，提升防灾响应效率。",
-    "url": "https://bestblogs.dev/article/27578817a3?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 科学网 · 科学新闻",
-    "topic": "个人成长",
-    "date": "2026-12-22",
-    "badge": "featured"
-  },
-  {
-    "title": "深入理解 AI Agent，从大语言模型到智能体系统",
-    "summary": "文章系统阐述 AI Agent 的构建要素、循环机制及实践案例，强调模型、工具、记忆与环境的协同，并提供提升可靠性与效率的实现路径。",
-    "url": "https://bestblogs.dev/article/07c716d386?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 衍时ZekAI",
+    "title": "当舞台奇观“触手可及” 剧场还能提供什么？",
+    "summary": "文章探讨布尔热瓦《跌落方间》在上海国际艺术节的表演，分析其跨学科舞台设计及观众体验。",
+    "url": "https://bestblogs.dev/article/3990a9acc0?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / finance.sina.cn",
     "topic": "商业科技",
-    "date": "2026-12-22",
-    "badge": "agent"
+    "date": "2026-12-24",
+    "badge": "featured"
   },
   {
-    "title": "Tianmu-Video：Agent 与模型协同设计，拓展电商视频生成的质量–成本帕累托前沿",
-    "summary": "快手提出 Tianmu-Video 框架，通过 Agent 任务规划与模型协同优化，显著提升电商视频生成的可用率并降低算力成本。",
-    "url": "https://bestblogs.dev/article/e16e0e10e8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 快手技术",
-    "topic": "软件编程",
-    "date": "2026-12-22",
-    "badge": "agent"
-  },
-  {
-    "title": "淘宝闪购语义平台·语义模型实践：语义层的骨架及 AI 取数的基石",
-    "summary": "本文系统阐述淘宝语义平台的语义模型架构、指标体系及 AI 取数实践，提供可复制的语义层建设方法论。",
-    "url": "https://bestblogs.dev/article/efa895b663?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 阿里技术",
-    "topic": "软件编程",
-    "date": "2026-12-22",
-    "badge": "model"
-  },
-  {
-    "title": "小红书推荐系统潮汐计算 Agent：让闲置算力持续创造业务价值",
-    "summary": "小红书通过潮汐计算 Agent 将夜间闲置算力提前完成推荐任务，提升白天推荐效果并实现业务指标提升。",
-    "url": "https://bestblogs.dev/article/655132ac34?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 小红书技术REDtech",
-    "topic": "软件编程",
-    "date": "2026-12-22",
-    "badge": "agent"
-  },
-  {
-    "title": "面向图像创作任务的 Skill 自进化机制与实践",
-    "summary": "本文介绍了基于递归自进化（RSI）技术构建的图像创作 Skill 自进化系统，通过三方对齐的理想态定义、双轨连续打分机制和帕累托树到图的演化拓扑，显著提升了信息图整体可用率从 61%至 85%，并实现了稳定的生成质量提升。",
-    "url": "https://bestblogs.dev/article/48ed289f54?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 百度Geek说",
+    "title": "AI 写作与人类创作的未来",
+    "summary": "本文通过对 AI 写作工具 DeepSeek 的深度探讨，分析其技术进步如何重塑创作生态，揭示人机协作的机遇与风险，并提出提升 AI 素养以维护人类主体性的思考。",
+    "url": "https://bestblogs.dev/article/3aca312f3b?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / chinawriter.com.cn",
     "topic": "人工智能",
-    "date": "2026-12-22",
+    "date": "2026-12-23",
+    "badge": "tooling"
+  },
+  {
+    "title": "郭循春：新旧银行团交替与日本攫取对华财政特权的国际博弈_爱思想",
+    "summary": "本文基于多国档案，系统梳理了第一次世界大战前后新旧银行团交替期间，日本利用政治借款与列强博弈、攫取对华财政特权的复杂外交历史。",
+    "url": "https://bestblogs.dev/article/fd16487940?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 郭循春",
+    "topic": "生活文化",
+    "date": "2026-12-23",
+    "badge": "featured"
+  },
+  {
+    "title": "“诗并非情感……而是经验”——为里尔克百年祭日作--世界文坛--中国作家网",
+    "summary": "本文通过分析里尔克百年诗诫及其对中国现代诗的影响，阐释了古希腊诗学中诗歌作为'经验'而非'情感'的创制观，及其在冯至及后世诗歌转型中的启示。",
+    "url": "https://bestblogs.dev/article/92ece4cda1?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / chinawriter.com.cn",
+    "topic": "生活文化",
+    "date": "2026-12-23",
+    "badge": "featured"
+  },
+  {
+    "title": "李孟倩 赵瑜：“授权”何以“赋能”：主流媒体系统性变革中的组织内创新驱动机制",
+    "summary": "文章通过问卷调查 1623 名地市级媒体从业者，揭示领导授权赋能行为通过工作自主性与责任感知链式中介作用，最终促进创新工作行为，并指出技术领导力是关键调节条件。",
+    "url": "https://bestblogs.dev/article/17a97fe4df?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 李孟倩 赵瑜",
+    "topic": "商业科技",
+    "date": "2026-12-23",
+    "badge": "featured"
+  },
+  {
+    "title": "张文杰 王洪喆：数字身份的物质性溯源：中国手机预付卡的基础设施化之路(1994～2024)",
+    "summary": "本文通过物质话语分析追溯中国手机预付卡从通信商品到国家认证基础设施的转型，阐释技术政治视角下身份治理的物质化进程。",
+    "url": "https://bestblogs.dev/article/cffc17dc43?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 张文杰 王洪喆",
+    "topic": "媒体资讯",
+    "date": "2026-12-23",
+    "badge": "featured"
+  },
+  {
+    "title": "操瑞青：全球视野、史料扩充与中国新闻传播史研究创新",
+    "summary": "文章论证中国新闻传播史研究需回归全球视野，通过史料扩充解决旧问题、提出新问题，实现学术创新。",
+    "url": "https://bestblogs.dev/article/68e6b02a90?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 操瑞青",
+    "topic": "生活文化",
+    "date": "2026-12-23",
+    "badge": "featured"
+  },
+  {
+    "title": "沉迷“鸟门”的年轻人，打算看遍全中国的鸟",
+    "summary": "自然写作者任宁分享其跨越千种鸟类的观鸟之旅，探讨观鸟如何成为对自然的深度观察与情感联结，以及在分心时代练习注视的意义。",
+    "url": "https://bestblogs.dev/article/8b82a7615f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 新周刊",
+    "topic": "生活文化",
+    "date": "2026-12-23",
     "badge": "featured"
   }
 ]
