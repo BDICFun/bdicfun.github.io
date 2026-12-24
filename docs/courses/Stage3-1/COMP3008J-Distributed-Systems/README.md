@@ -29,6 +29,7 @@ Project是一个案例研究，调研写报告。
 ### 🛠️ 历年试卷
 
 #### 📝 期末考试 (Final Exam)
+- [2026-27 Exam Paper](./exam/COMP3008J%20Distributed%20Systems%20Final%20Exam%202026-27.pdf)
 - [2021-2022 Exam Paper](./exam/COMP3008J%20Distributed%20Systems%20Exam%20Paper%202021.pdf)
 - [2018-2019 Exam Paper](./exam/COMP3008J%20Exam%20Paper%202019.pdf)
 - [2017-18 Exam Paper](./exam/COMP3008J%20Distributed%20Systems%20Semester%201%202017_18%20.pdf)
