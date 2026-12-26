@@ -1,74 +1,74 @@
 [
   {
-    "title": "集成电路技术的发展与创新",
-    "summary": "本文系统梳理了集成电路技术的发展历程与创新路径，从材料、原理、结构、互连集成、计算架构五个维度阐述摩尔时代及后摩尔时代的技术演进，并分析我国产业现状与挑战。",
-    "url": "https://bestblogs.dev/article/d4562b505d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 中国物理学会期刊网",
+    "title": "WAM-Policy 让机器狗用前腿操作：验证 10 项仿真任务与 3 项真机任务",
+    "summary": "WAM-Policy 最终模型在 10 项仿真任务中达到 85% 成功率，第一阶段模型在 Go2 Air 真机上展示了 3 项任务。",
+    "url": "https://bestblogs.dev/article/7614139f83?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 量子位",
+    "topic": "人工智能",
+    "date": "2026-12-26",
+    "badge": "model"
+  },
+  {
+    "title": "分享 BestBlogs 收录的 3，257 个 RSS 订阅源，AI 时代，读什么比怎么读更重要",
+    "summary": "作者将 BestBlogs 收录的 3，257 个 RSS 订阅源整理为 25 份可导入的 OPML 文件，并说明按主题、平台、优先级筛选及借助 AI 与读见建立私人阅读流的方法。",
+    "url": "https://bestblogs.dev/article/92881d4352?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / Gino Zhang",
+    "topic": "软件编程",
+    "date": "2026-12-26",
+    "badge": "tooling"
+  },
+  {
+    "title": "实地探访美国数据中心：抗议者到底在反对什么？",
+    "summary": "美国居民反对在居住区建设大型数据中心，主要因噪音、污染、用水及房价压力等生活质量担忧。",
+    "url": "https://bestblogs.dev/article/9287a0bb78?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 硅谷101",
     "topic": "商业科技",
     "date": "2026-12-25",
     "badge": "featured"
   },
   {
-    "title": "科技爱好者周刊（第 425 期）：数学末日",
-    "summary": "阮一峰的科技爱好者周刊第 425 期聚焦「数学末日」现象，探讨 AI 在一年内解决大量未解数学难题对学术评价体系的冲击，同时讨论语义化版本的终结、MIT + NO CLAUDE 开源许可证以及多项前沿科技动态与工具。",
-    "url": "https://bestblogs.dev/article/8b103f1469?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 阮一峰",
-    "topic": "软件编程",
+    "title": "jina-embeddings-v5.1-omni：参数量不变，图像、音频和视频全面提分",
+    "summary": "文章介绍了 jina-embeddings-v5.1-omni-nano 和 small 两款模型，参数量不变但性能提升，支持多模态并实现低迁移成本。",
+    "url": "https://bestblogs.dev/article/b1a62b62ec?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / Jina AI",
+    "topic": "人工智能",
     "date": "2026-12-25",
     "badge": "model"
   },
   {
-    "title": "Qoder 工程实践：视频 AI 正站在 Coding Agent 曾经的十字路口",
-    "summary": "文章阐述视频 AI 正从专用剪辑工具向全能 Coding Agent 过渡，提出将剪辑工具封装为 Agent 并通过多模型协同与 Code2Video 实现精准交付的工程实践。",
-    "url": "https://bestblogs.dev/article/33dbd6a2a5?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 阿里技术",
-    "topic": "软件编程",
-    "date": "2026-12-24",
-    "badge": "agent"
-  },
-  {
-    "title": "我玩了一周的「红果游戏」，有点停不下来了",
-    "summary": "AI 辅助开发工具的爆发推动了 TapTap Play 等小游戏平台的兴起，使得游戏呈现出如同“红果短剧”般的即刷即玩和快速消费特征，并让游戏制作逐渐走向日常消遣和大众内容创作。",
-    "url": "https://bestblogs.dev/article/ef16d335cf?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 郑廷旭",
+    "title": "胡泳：被大模型加速的“廉价”知识",
+    "summary": "文章探讨大模型加速下基础学科知识的‘廉价’化，并审视预测与解释的关系及科研生态的变革。",
+    "url": "https://bestblogs.dev/article/bd4fa992ba?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 腾讯研究院",
     "topic": "商业科技",
-    "date": "2026-12-24",
-    "badge": "tooling"
+    "date": "2026-12-25",
+    "badge": "model"
   },
   {
-    "title": "从单机、多机、RL 到拼装：AI Infra 演进四个阶段后，下一代引擎该怎么设计？",
-    "summary": "支付宝技术专家苏乐介绍 AReno 如何用同一套算子、归约顺序和数值约定统一强化学习后训练中的生成与更新，并报告在所测上下文长度下，参与学习的 token 平均绝对 logprob 差为 0。",
-    "url": "https://bestblogs.dev/article/cfe4293874?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+    "summary": "快手电商导购 Agent 通过 Harness Loop 实现跨业务域协同、上下文压缩与持续自进化，显著提升用户对话效率与购物完成率。",
+    "url": "https://bestblogs.dev/article/0473901347?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
     "source": "BestBlogs / InfoQ 中文",
     "topic": "软件编程",
-    "date": "2026-12-24",
-    "badge": "tooling"
-  },
-  {
-    "title": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
-    "summary": "文章盘点了 2026 年大模型在代码创作化、智力廉价化、Agent 生活化和创作消费化等维度的突破，并探讨了在 AI 快速演进（技术通缩）下人们从「一人公司」走向「睡大觉」的心态转变。",
-    "url": "https://bestblogs.dev/article/84ac6ff15f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 方俊鸣",
-    "topic": "媒体资讯",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "badge": "agent"
   },
   {
-    "title": "谁说“少年足球之城”，只能诞生在中心城市？",
-    "summary": "志丹县通过丁常保的执着推动，打造少年足球之城，证明足球文化可在非中心城市蓬勃发展。",
-    "url": "https://bestblogs.dev/article/68343df68c?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 足球报",
-    "topic": "体育运动",
-    "date": "2026-12-24",
-    "badge": "featured"
+    "title": "越过能力，抵达信任——基础模型及智能体趋势观察（附 PPT 解读）",
+    "summary": "文章系统阐述基础模型与智能体的趋势，强调从能力提升到可托付性交付的演进路径，提出稳定性、可验证性和可撤回性为核心的评测基准。",
+    "url": "https://bestblogs.dev/article/76d139e012?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / CAICT人工智能研究所",
+    "topic": "人工智能",
+    "date": "2026-12-25",
+    "badge": "model"
   },
   {
-    "title": "Push 多事件决策架构演进：从“先到先得”到“统一分配”",
-    "summary": "文章阐述唯品会 Push 多事件决策架构从单一先到先得升级为用户维度统一分配，以提升触达机会的精准度和点击率。",
-    "url": "https://bestblogs.dev/article/e63d1e9a5f?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 唯品技术",
+    "title": "中国在月球背面发现的尘埃表明，月球上的水可能“不仅仅是冰”",
+    "summary": "月球背面尘埃表明月球水不只是冰，可能包含液态水活动及多元来源",
+    "url": "https://bestblogs.dev/article/634cbdc318?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 忒修斯之屋",
     "topic": "商业科技",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "badge": "featured"
   }
 ]
