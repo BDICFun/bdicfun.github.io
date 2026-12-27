@@ -2,7 +2,7 @@
   {
     "title": "WAM-Policy 让机器狗用前腿操作：验证 10 项仿真任务与 3 项真机任务",
     "summary": "WAM-Policy 最终模型在 10 项仿真任务中达到 85% 成功率，第一阶段模型在 Go2 Air 真机上展示了 3 项任务。",
-    "url": "https://bestblogs.dev/article/7614139f83?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "url": "https://www.bestblogs.dev/article/7614139f83?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
     "source": "BestBlogs / 量子位",
     "topic": "人工智能",
     "date": "2026-12-26",
@@ -11,63 +11,63 @@
   {
     "title": "分享 BestBlogs 收录的 3，257 个 RSS 订阅源，AI 时代，读什么比怎么读更重要",
     "summary": "作者将 BestBlogs 收录的 3，257 个 RSS 订阅源整理为 25 份可导入的 OPML 文件，并说明按主题、平台、优先级筛选及借助 AI 与读见建立私人阅读流的方法。",
-    "url": "https://bestblogs.dev/article/92881d4352?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "url": "https://www.bestblogs.dev/article/92881d4352?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
     "source": "BestBlogs / Gino Zhang",
     "topic": "软件编程",
     "date": "2026-12-26",
     "badge": "tooling"
   },
   {
-    "title": "实地探访美国数据中心：抗议者到底在反对什么？",
-    "summary": "美国居民反对在居住区建设大型数据中心，主要因噪音、污染、用水及房价压力等生活质量担忧。",
-    "url": "https://bestblogs.dev/article/9287a0bb78?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 硅谷101",
+    "title": "《尾牙》美术复盘：独立游戏团队如何快速确定游戏美术方向？",
+    "summary": "《尾牙》用简易样稿验证战场辨识度和制作成本，再以像素风和低分辨率 3D 渲染简化动画，将旗帜动画的工期从预计 5 周降到 1 周。",
+    "url": "https://www.bestblogs.dev/article/e9dd875406?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / gamelook.com.cn",
+    "topic": "产品设计",
+    "date": "2026-12-25",
+    "badge": "featured"
+  },
+  {
+    "title": "薛云奎——如何利用财报分析互联网的商业模式",
+    "summary": "薛云奎用亚马逊、阿里和京东逾 10 年的财报说明，理解电商模式要结合收入确认、业务构成和费用配比，才能解释营收与毛利率差异。",
+    "url": "https://www.bestblogs.dev/article/e65fd58b9e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / ckgsb.com",
     "topic": "商业科技",
     "date": "2026-12-25",
     "badge": "featured"
   },
   {
-    "title": "jina-embeddings-v5.1-omni：参数量不变，图像、音频和视频全面提分",
-    "summary": "文章介绍了 jina-embeddings-v5.1-omni-nano 和 small 两款模型，参数量不变但性能提升，支持多模态并实现低迁移成本。",
-    "url": "https://bestblogs.dev/article/b1a62b62ec?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / Jina AI",
-    "topic": "人工智能",
+    "title": "苏宇：数字时代的技术性正当程序：理论检视与制度构建",
+    "summary": "苏宇提出，自动化行政的正当程序应贯穿系统建设、个案决定和救济，使公众能理解系统如何运行，并使当事人能质疑决定、获得人工审查。",
+    "url": "https://www.bestblogs.dev/article/98fda37cb9?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 苏宇",
+    "topic": "生活文化",
     "date": "2026-12-25",
-    "badge": "model"
+    "badge": "featured"
   },
   {
-    "title": "胡泳：被大模型加速的“廉价”知识",
-    "summary": "文章探讨大模型加速下基础学科知识的‘廉价’化，并审视预测与解释的关系及科研生态的变革。",
-    "url": "https://bestblogs.dev/article/bd4fa992ba?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 腾讯研究院",
-    "topic": "商业科技",
+    "title": "BioWare 传奇制作人 James Ohlen 专访：我是个不折不扣的暴雪粉丝",
+    "summary": "BioWare 前首席设计师詹姆斯·欧伦在专访中回顾从跑团到《博德之门》系列的创作历程，分享角色原型、即时暂停系统、招聘方法与管理教训，并评价《博德之门 3》与续作挑战。",
+    "url": "https://www.bestblogs.dev/article/a49d47cac8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 3DM游戏网",
+    "topic": "生活文化",
     "date": "2026-12-25",
-    "badge": "model"
+    "badge": "featured"
   },
   {
-    "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
-    "summary": "快手电商导购 Agent 通过 Harness Loop 实现跨业务域协同、上下文压缩与持续自进化，显著提升用户对话效率与购物完成率。",
-    "url": "https://bestblogs.dev/article/0473901347?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / InfoQ 中文",
-    "topic": "软件编程",
+    "title": "专访｜欧洲科学艺术院院士卡尔本：《格尔尼卡》前的哭泣与审美",
+    "summary": "知觉科学家卡尔本借《格尔尼卡》前的哭泣，解释审美如何由语义模糊、文化经验与熟悉程度共同塑造，并回应经典崇拜与修复争议。",
+    "url": "https://www.bestblogs.dev/article/0d77461d04?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 澎湃新闻记者 黄松",
+    "topic": "生活文化",
     "date": "2026-12-25",
-    "badge": "agent"
+    "badge": "featured"
   },
   {
-    "title": "越过能力，抵达信任——基础模型及智能体趋势观察（附 PPT 解读）",
-    "summary": "文章系统阐述基础模型与智能体的趋势，强调从能力提升到可托付性交付的演进路径，提出稳定性、可验证性和可撤回性为核心的评测基准。",
-    "url": "https://bestblogs.dev/article/76d139e012?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / CAICT人工智能研究所",
-    "topic": "人工智能",
-    "date": "2026-12-25",
-    "badge": "model"
-  },
-  {
-    "title": "中国在月球背面发现的尘埃表明，月球上的水可能“不仅仅是冰”",
-    "summary": "月球背面尘埃表明月球水不只是冰，可能包含液态水活动及多元来源",
-    "url": "https://bestblogs.dev/article/634cbdc318?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 忒修斯之屋",
-    "topic": "商业科技",
+    "title": "IGN 播放超 500 万，黄金矿工上架 Steam 后，原作者：原来我们有这么多中国粉丝",
+    "summary": "《黄金矿工》原作者马尔科姆与丹尼尔在游戏上架 Steam、IGN 中国试玩视频播放破 500 万后重新被中国玩家记起，文章以邮件访谈和网络档案还原其二十余年创作、IP 流转与中国传播史。",
+    "url": "https://www.bestblogs.dev/article/c74e4d9eb8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 陈威远",
+    "topic": "生活文化",
     "date": "2026-12-25",
     "badge": "featured"
   }
