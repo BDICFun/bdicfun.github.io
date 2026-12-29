@@ -1,74 +1,74 @@
 [
   {
-    "title": "费孝通：家庭结构变动中的老年赡养问题(1)——再论中国家庭结构的变动",
-    "summary": "费孝通在 1983 年的讲稿中，以江村调查讨论住户结构变化怎样影响子女对父母的经济赡养和精神照料，并说明单村材料的局限。",
-    "url": "https://www.bestblogs.dev/article/5c35c208c5?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 费孝通",
-    "topic": "生活文化",
-    "date": "2026-12-27",
+    "title": "1 个华人，干成了海外版“今日头条”",
+    "summary": "NewsBreak 由华人创始人郑朝晖创立，凭借 AI 推荐和自研广告系统在美国实现 4000 万月活跃用户，并向本地生活 AI 服务转型。",
+    "url": "https://www.bestblogs.dev/article/a4afb7950d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 163.com",
+    "topic": "商业科技",
+    "date": "2026-12-28",
     "badge": "featured"
   },
   {
-    "title": "88 岁老人被拉进 1900 个养生群，77 万条未读消息！伤身体、掏空老人钱包……起底伪健康科普乱象→",
-    "summary": "调查揭露 AI 生成的伪健康科普视频与养生群营销链条，诱导老年人购买高价产品、停药导致健康风险，多部门联合打击整治。",
-    "url": "https://www.bestblogs.dev/article/7273fe36d2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "title": "5 天课收费 7 万元，癌症患者离世前一天还在交费上课！起底“灵修”类精神控制骗局套路→",
+    "summary": "调查揭露“灵修”课程和能量金字塔等精神控制骗局，通过恐惧制造、解药诱导、依赖强化和持续敛财四步实现传销诈骗，导致多人财产损失甚至生命损失。",
+    "url": "https://www.bestblogs.dev/article/607754a75a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
     "source": "BestBlogs / 央广网",
     "topic": "媒体资讯",
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "badge": "featured"
   },
   {
-    "title": "义乌“中东世界”：战火、商路与第二故乡",
-    "summary": "霍尔木兹与曼德海峡受阻后，义乌到中东的运费翻倍、订单收缩，而三十年间在此扎根的也门、伊拉克、叙利亚和巴勒斯坦商人，正靠拼柜、代理与人情信用维持这条商路。",
-    "url": "https://www.bestblogs.dev/article/e71f619157?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 南方周末",
+    "title": "AI 编程时代的降熵方法与工程实践",
+    "summary": "文章指出 AI 编码导致代码熵增，全量审码不可行，文档驱动失效，主张架构驱动开发并通过共享架构图实现人机对齐。",
+    "url": "https://www.bestblogs.dev/article/42238490d2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 腾讯技术工程",
+    "topic": "软件编程",
+    "date": "2026-12-28",
+    "badge": "tooling"
+  },
+  {
+    "title": "恩熙数字人的云端运行架构与稳定性实践",
+    "summary": "恩熙数字人通过钉钉消息处理流程展示云端运行架构、身份权限与全链路稳定性实践，并利用 AI Agent 进行线上问题排查与研发迭代。",
+    "url": "https://www.bestblogs.dev/article/6ac888de34?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 大淘宝技术",
+    "topic": "软件编程",
+    "date": "2026-12-28",
+    "badge": "agent"
+  },
+  {
+    "title": "特朗普拒签 MATCH 法案却不行使否决权，S.6088 将于元旦自动成法",
+    "summary": "特朗普拒绝签署含 MATCH 法案的 S.6088，法案将于 2027 年 1 月 1-2 日自动生效，白宫以不签字方式既免除政治责任又保留行政执行弹性，中国企业需按 150 日窗口重排合规。",
+    "url": "https://www.bestblogs.dev/article/6c258162ab?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 国际贸易合规观察",
+    "topic": "商业科技",
+    "date": "2026-12-28",
+    "badge": "featured"
+  },
+  {
+    "title": "为什么说大语言模型没有创造力？｜《制度如何思考》",
+    "summary": "文章论证大语言模型虽具高效解决问题能力，但因沿用预设目的论，缺乏在情境变化中重新审视问题的创造力，这与制度如何思考的理论形成形成呼应。",
+    "url": "https://www.bestblogs.dev/article/1dd1740e95?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 腾讯新闻",
+    "topic": "人工智能",
+    "date": "2026-12-28",
+    "badge": "model"
+  },
+  {
+    "title": "英伟达最古老的盟友如何成为中国芯片走私的后门",
+    "summary": "文章揭露英伟达与超微电脑的合作被用于向中国走私受限芯片，涉及多名高管及复杂的跨国走私网络。",
+    "url": "https://www.bestblogs.dev/article/ca3c47b4e2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / ADAM SATARIANO, SELAM GEBREKIDAN, ANA SWANSON",
     "topic": "媒体资讯",
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "badge": "featured"
   },
   {
-    "title": "央视暗访物流园：违规商户称喜欢检查",
-    "summary": "央视记者暗访海口南北通物流园，发现商户在检查前临时停工、清扫，检查后恢复生产，存在消防和粉尘安全隐患。",
-    "url": "https://www.bestblogs.dev/article/af6a52420b?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 央视新闻",
-    "topic": "媒体资讯",
-    "date": "2026-12-27",
-    "badge": "featured"
-  },
-  {
-    "title": "日本温泉：走进「地狱」，体验延续数百年的养生传统",
-    "summary": "本文通过别府市的「湯治」旅馆，详尽介绍了日本温泉养生传统的历史渊源、现代演变及其对现代人的心身疗愈价值。",
-    "url": "https://www.bestblogs.dev/article/4c58d3cfcb?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 石川忍（Shinobu Ishikawa）",
-    "topic": "生活文化",
-    "date": "2026-12-27",
-    "badge": "featured"
-  },
-  {
-    "title": "逝世 100 周年丨里尔克：在渴望之光里，穿过每一个日子",
-    "summary": "本文纪念奥地利诗人里尔克逝世 100 周年，通过他的生平经历、创作作品及其精神遗产，阐释诗歌如何从恐惧中造物，以及诗歌在超越日常生活意义方面的独特价值。",
-    "url": "https://www.bestblogs.dev/article/6d44af4f36?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 新京报书评周刊",
-    "topic": "生活文化",
-    "date": "2026-12-27",
-    "badge": "featured"
-  },
-  {
-    "title": "手稿的背面：纪念史傅德教授",
-    "summary": "本文通过马克思伦敦笔记的细部考证，揭示史傅德教授如何从手稿笔误中发现劳动力商品理论的起源，并回顾其在马克思主义史学、法国大革命选民运动、德法民族关系以及莫斯科审判等领域的卓越贡献。",
-    "url": "https://www.bestblogs.dev/article/63413ada5d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 孙一洲",
-    "topic": "生活文化",
-    "date": "2026-12-27",
-    "badge": "featured"
-  },
-  {
-    "title": "厄尔尼诺“爆表”：一个历史经验失效的冬天",
-    "summary": "超强厄尔尼诺可能持续至 2027 年，显著改变全球气温和降水格局，对农业、能源、金融等行业构成跨行业风险，需提前预警与韧性建设。",
-    "url": "https://www.bestblogs.dev/article/53a9bbad47?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 腾讯财经",
-    "topic": "投资财经",
-    "date": "2026-12-26",
+    "title": "2026 年业务故障年度回顾：当\"部分区域不可用\"成为常态",
+    "summary": "本文汇总 2026 年跨云、支付、航空等领域的重大业务故障案例，分析物理层、控制平面、AI 变量及自动化风险，提出十项运维实践建议。",
+    "url": "https://www.bestblogs.dev/article/eb9b284813?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 运维事故",
+    "topic": "商业科技",
+    "date": "2026-12-28",
     "badge": "featured"
   }
 ]
