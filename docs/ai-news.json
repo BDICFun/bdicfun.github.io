@@ -1,74 +1,74 @@
 [
   {
-    "title": "1 个华人，干成了海外版“今日头条”",
-    "summary": "NewsBreak 由华人创始人郑朝晖创立，凭借 AI 推荐和自研广告系统在美国实现 4000 万月活跃用户，并向本地生活 AI 服务转型。",
-    "url": "https://www.bestblogs.dev/article/a4afb7950d?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 163.com",
+    "title": "Jina AI 创业复盘：AI 团队的 Scaling Law 是什么",
+    "summary": "创始人肖涵复盘 Jina AI 为何砍掉已有收入的应用，将团队从 60 多人缩到 30 多人并押注搜索模型，以及做到 200 万美元 ARR、被 Elastic 收购后，仍未解决的团队扩张难题。",
+    "url": "https://www.bestblogs.dev/article/4764c419a9?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 品玩 · 实时要闻",
     "topic": "商业科技",
-    "date": "2026-12-28",
-    "badge": "featured"
-  },
-  {
-    "title": "5 天课收费 7 万元，癌症患者离世前一天还在交费上课！起底“灵修”类精神控制骗局套路→",
-    "summary": "调查揭露“灵修”课程和能量金字塔等精神控制骗局，通过恐惧制造、解药诱导、依赖强化和持续敛财四步实现传销诈骗，导致多人财产损失甚至生命损失。",
-    "url": "https://www.bestblogs.dev/article/607754a75a?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 央广网",
-    "topic": "媒体资讯",
-    "date": "2026-12-28",
-    "badge": "featured"
-  },
-  {
-    "title": "AI 编程时代的降熵方法与工程实践",
-    "summary": "文章指出 AI 编码导致代码熵增，全量审码不可行，文档驱动失效，主张架构驱动开发并通过共享架构图实现人机对齐。",
-    "url": "https://www.bestblogs.dev/article/42238490d2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 腾讯技术工程",
-    "topic": "软件编程",
-    "date": "2026-12-28",
-    "badge": "tooling"
-  },
-  {
-    "title": "恩熙数字人的云端运行架构与稳定性实践",
-    "summary": "恩熙数字人通过钉钉消息处理流程展示云端运行架构、身份权限与全链路稳定性实践，并利用 AI Agent 进行线上问题排查与研发迭代。",
-    "url": "https://www.bestblogs.dev/article/6ac888de34?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 大淘宝技术",
-    "topic": "软件编程",
-    "date": "2026-12-28",
-    "badge": "agent"
-  },
-  {
-    "title": "特朗普拒签 MATCH 法案却不行使否决权，S.6088 将于元旦自动成法",
-    "summary": "特朗普拒绝签署含 MATCH 法案的 S.6088，法案将于 2027 年 1 月 1-2 日自动生效，白宫以不签字方式既免除政治责任又保留行政执行弹性，中国企业需按 150 日窗口重排合规。",
-    "url": "https://www.bestblogs.dev/article/6c258162ab?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 国际贸易合规观察",
-    "topic": "商业科技",
-    "date": "2026-12-28",
-    "badge": "featured"
-  },
-  {
-    "title": "为什么说大语言模型没有创造力？｜《制度如何思考》",
-    "summary": "文章论证大语言模型虽具高效解决问题能力，但因沿用预设目的论，缺乏在情境变化中重新审视问题的创造力，这与制度如何思考的理论形成形成呼应。",
-    "url": "https://www.bestblogs.dev/article/1dd1740e95?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 腾讯新闻",
-    "topic": "人工智能",
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "badge": "model"
   },
   {
-    "title": "英伟达最古老的盟友如何成为中国芯片走私的后门",
-    "summary": "文章揭露英伟达与超微电脑的合作被用于向中国走私受限芯片，涉及多名高管及复杂的跨国走私网络。",
-    "url": "https://www.bestblogs.dev/article/ca3c47b4e2?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / ADAM SATARIANO, SELAM GEBREKIDAN, ANA SWANSON",
-    "topic": "媒体资讯",
-    "date": "2026-12-28",
+    "title": "AI Coding 全生命周期的企业级 FDE 工程实践",
+    "summary": "一支两人团队用规格驱动开发交付 IPO 合规对标平台，把需求评审、变更追溯和分层验证写进 AI 编程流程，正式联调前发现了 13 个接口问题。",
+    "url": "https://www.bestblogs.dev/article/1aad943285?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / github.com",
+    "topic": "人工智能",
+    "date": "2026-12-29",
+    "badge": "tooling"
+  },
+  {
+    "title": "李云逸 徐有威：上海小三线建设中的核反应堆研制（1966—1973）",
+    "summary": "李云逸、徐有威据上海解密档案将当地核电研发的正式起点追溯到 1966 年，认为保障后方工业基地战时供电是早期选址和选型的关键。",
+    "url": "https://www.bestblogs.dev/article/8c2c75a38b?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 李云逸 徐有威",
+    "topic": "生活文化",
+    "date": "2026-12-29",
     "badge": "featured"
   },
   {
-    "title": "2026 年业务故障年度回顾：当\"部分区域不可用\"成为常态",
-    "summary": "本文汇总 2026 年跨云、支付、航空等领域的重大业务故障案例，分析物理层、控制平面、AI 变量及自动化风险，提出十项运维实践建议。",
-    "url": "https://www.bestblogs.dev/article/eb9b284813?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 运维事故",
+    "title": "张亦冰：两宋之际两浙地区的民变与国家力量整合",
+    "summary": "张亦冰认为，宋廷能在南渡后立足两浙，部分得益于平定方腊起义前后学会了跨州调兵、借重乡里力量，并把零散的酒税、契税等收入集中征调。",
+    "url": "https://www.bestblogs.dev/article/3b20aca9cd?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 张亦冰",
+    "topic": "生活文化",
+    "date": "2026-12-29",
+    "badge": "featured"
+  },
+  {
+    "title": "胜宏投入的产线设备，要赚几代芯片的钱？",
+    "summary": "胜宏的高端 PCB 排单已延续至 2028 年，主要设备预计平均用 10 年，扩产能否回本取决于设备能否持续承接换代后的高毛利订单。",
+    "url": "https://www.bestblogs.dev/article/faa1486e1e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 晚点LatePost",
+    "topic": "投资财经",
+    "date": "2026-12-29",
+    "badge": "featured"
+  },
+  {
+    "title": "每度电少赚 25%，宁德时代的利润去哪儿了",
+    "summary": "宁德时代第三季度每度电净利润从过去六年约 110 元降至 82 元，车企多供砍价、税费压力和产能利用率下降共同挤压利润。",
+    "url": "https://www.bestblogs.dev/article/7c496dadc4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 晚点LatePost",
     "topic": "商业科技",
-    "date": "2026-12-28",
+    "date": "2026-12-29",
+    "badge": "featured"
+  },
+  {
+    "title": "AI 到底赚不赚钱？",
+    "summary": "价值原力筛查的 98 份业绩电话会中，70 家公司谈及 AI，却没有一家在同一句话里交代自用 AI 的净收益和总投入，实际盈利比例仍难判断。",
+    "url": "https://www.bestblogs.dev/article/32d2c13417?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 价值原力",
+    "topic": "商业科技",
+    "date": "2026-12-29",
+    "badge": "featured"
+  },
+  {
+    "title": "UltraCache：高性能 KV Cache 架构实践",
+    "summary": "UltraCache 将共享 KV 缓存部署在推理机上，按网络域自动组池，在并发 4、输入 32K 且目标复用 31K 的问答测试中，内存组请求吞吐达到无缓存复用基线的 4.45 倍。",
+    "url": "https://www.bestblogs.dev/article/67f9d2cb3b?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 腾讯技术工程",
+    "topic": "人工智能",
+    "date": "2026-12-29",
     "badge": "featured"
   }
 ]
