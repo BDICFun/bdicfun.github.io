@@ -1,5 +1,59 @@
 [
   {
+    "title": "复盘 Pickle：6 人团队，如何做出韩国用户量第一的 Personal AI？",
+    "summary": "6 人团队创办的 Personal AI 产品 Pickle 在韩国市场迅速崛霸，靠云端虚拟机实现全场景自动化办事，最终成为韩国最活跃的 Personal Agent，甚至超越了 ChatGPT 和 Claude 的留存率。",
+    "url": "https://www.bestblogs.dev/article/6d2dce7244?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / Founder Park",
+    "topic": "商业科技",
+    "date": "2026-12-30",
+    "badge": "agent"
+  },
+  {
+    "title": "从黑盒到可观测：DataWorks DataAgent 的可观测能力建设",
+    "summary": "本文介绍 DataWorks DataAgent 如何基于 OpenTelemetry 构建可观测能力，通过 trace、log、metric 三类信号拆解复杂的 AI Agent 运行链路，实现慢请求定位、跨系统责任对齐和成本归因。",
+    "url": "https://www.bestblogs.dev/article/08cb2b4414?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 阿里技术",
+    "topic": "人工智能",
+    "date": "2026-12-30",
+    "badge": "agent"
+  },
+  {
+    "title": "把 AI Coding 用在淘宝交易研发里：我们踩过的 4 个坑",
+    "summary": "本文通过作者在淘宝交易研发中实践 AI Coding 过程，系统梳理了定位预期、工程边界、工具落地和输出监管等 5 大核心问题，揭示了 AI 不是许愿池、Skill 低效、工具疲劳、输出失衡等关键挑战，并提出了拆解工程、贴合工作流、可视化观测等务实解法。",
+    "url": "https://www.bestblogs.dev/article/1c3676192e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 大淘宝技术",
+    "topic": "软件编程",
+    "date": "2026-12-30",
+    "badge": "tooling"
+  },
+  {
+    "title": "把百万上下文显存压到几十 MiB？HorizonKV 在 MLX 与 vLLM 上实测",
+    "summary": "本文通过实测验证 HorizonKV 在 Apple M4 Max、NVIDIA L40S 和 A40 上的性能表现，展示其在压制显存、提升解码速度方面的效果，并指出在数据中心高并发场景下的局限性。",
+    "url": "https://www.bestblogs.dev/article/8d0cecd212?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / InfoQ 中文",
+    "topic": "软件编程",
+    "date": "2026-12-30",
+    "badge": "model"
+  },
+  {
+    "title": "一文讲透 Agent 成本优化：输出砍掉 44%，账单为何几乎没动？",
+    "summary": "本文系统梳理了 Agent 成本优化的四个维度（模型输入、调用次数、输出与计费），分析了 RAG、提示词压缩、语义缓存、模型路由等方法及其在 Agent 场景中的应用，以及社区工具和实际使用的策略。",
+    "url": "https://www.bestblogs.dev/article/58bc4dbcd8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 腾讯云开发者",
+    "topic": "软件编程",
+    "date": "2026-12-30",
+    "badge": "agent"
+  },
+  {
+    "title": "Mem0 2026 AI 记忆报告：七大厂交卷后，还卡在哪三件事？",
+    "summary": "本文系统梳理了 2026 年 AI 记忆技术的全景发展，分析了七大厂商在 Agent 记忆落地中的实践、挑战及核心难点，聚焦存什么、保鲜、防投毒三大关键问题。",
+    "url": "https://www.bestblogs.dev/article/171ede0a70?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 小互 · AI 解读站",
+    "topic": "人工智能",
+    "date": "2026-12-30",
+    "badge": "agent"
+  },
+  {
     "title": "Jina AI 创业复盘：AI 团队的 Scaling Law 是什么",
     "summary": "创始人肖涵复盘 Jina AI 为何砍掉已有收入的应用，将团队从 60 多人缩到 30 多人并押注搜索模型，以及做到 200 万美元 ARR、被 Elastic 收购后，仍未解决的团队扩张难题。",
     "url": "https://www.bestblogs.dev/article/4764c419a9?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
@@ -16,59 +70,5 @@
     "topic": "人工智能",
     "date": "2026-12-29",
     "badge": "tooling"
-  },
-  {
-    "title": "李云逸 徐有威：上海小三线建设中的核反应堆研制（1966—1973）",
-    "summary": "李云逸、徐有威据上海解密档案将当地核电研发的正式起点追溯到 1966 年，认为保障后方工业基地战时供电是早期选址和选型的关键。",
-    "url": "https://www.bestblogs.dev/article/8c2c75a38b?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 李云逸 徐有威",
-    "topic": "生活文化",
-    "date": "2026-12-29",
-    "badge": "featured"
-  },
-  {
-    "title": "张亦冰：两宋之际两浙地区的民变与国家力量整合",
-    "summary": "张亦冰认为，宋廷能在南渡后立足两浙，部分得益于平定方腊起义前后学会了跨州调兵、借重乡里力量，并把零散的酒税、契税等收入集中征调。",
-    "url": "https://www.bestblogs.dev/article/3b20aca9cd?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 张亦冰",
-    "topic": "生活文化",
-    "date": "2026-12-29",
-    "badge": "featured"
-  },
-  {
-    "title": "胜宏投入的产线设备，要赚几代芯片的钱？",
-    "summary": "胜宏的高端 PCB 排单已延续至 2028 年，主要设备预计平均用 10 年，扩产能否回本取决于设备能否持续承接换代后的高毛利订单。",
-    "url": "https://www.bestblogs.dev/article/faa1486e1e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 晚点LatePost",
-    "topic": "投资财经",
-    "date": "2026-12-29",
-    "badge": "featured"
-  },
-  {
-    "title": "每度电少赚 25%，宁德时代的利润去哪儿了",
-    "summary": "宁德时代第三季度每度电净利润从过去六年约 110 元降至 82 元，车企多供砍价、税费压力和产能利用率下降共同挤压利润。",
-    "url": "https://www.bestblogs.dev/article/7c496dadc4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 晚点LatePost",
-    "topic": "商业科技",
-    "date": "2026-12-29",
-    "badge": "featured"
-  },
-  {
-    "title": "AI 到底赚不赚钱？",
-    "summary": "价值原力筛查的 98 份业绩电话会中，70 家公司谈及 AI，却没有一家在同一句话里交代自用 AI 的净收益和总投入，实际盈利比例仍难判断。",
-    "url": "https://www.bestblogs.dev/article/32d2c13417?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 价值原力",
-    "topic": "商业科技",
-    "date": "2026-12-29",
-    "badge": "featured"
-  },
-  {
-    "title": "UltraCache：高性能 KV Cache 架构实践",
-    "summary": "UltraCache 将共享 KV 缓存部署在推理机上，按网络域自动组池，在并发 4、输入 32K 且目标复用 31K 的问答测试中，内存组请求吞吐达到无缓存复用基线的 4.45 倍。",
-    "url": "https://www.bestblogs.dev/article/67f9d2cb3b?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 腾讯技术工程",
-    "topic": "人工智能",
-    "date": "2026-12-29",
-    "badge": "featured"
   }
 ]
