@@ -1,10 +1,64 @@
 [
   {
+    "title": "AI 没有护城河？",
+    "summary": "本文从进入门槛、护城河薄弱、溢价稀释、RSI 突破三个维度分析，指出基础模型层的高进入门槛不等于丰厚回报，2027 年是否迎来新拐点取决于技术代差、效率资本耐力及递归自我改进能否跨越临界点。",
+    "url": "https://www.bestblogs.dev/article/10c6543985?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 腾讯研究院",
+    "topic": "人工智能",
+    "date": "2026-12-31",
+    "badge": "model"
+  },
+  {
+    "title": "一盒 3.9 元的鲜奶背后，中国零售正在重写零供规则",
+    "summary": "文章分析中国零售商通过自有品牌和直供模式重构牛奶供应链，展示了山姆、胖东来等标杆模式向小规格、高自有品牌比例的转变，以及头部乳企与上游牧场的深度绑定如何塑造新零售格局。",
+    "url": "https://www.bestblogs.dev/article/35221d7b82?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 晚点LatePost",
+    "topic": "商业科技",
+    "date": "2026-12-31",
+    "badge": "featured"
+  },
+  {
+    "title": "看完 Sebastian Raschka 整理的 102 个开源大模型架构图，聊聊今年做推理引擎的一些变化",
+    "summary": "文章从 KV 显存计算、统一分配、线性前缀缓存、投机回滚和循环层拆解等角度，梳理了 2026 年开源大模型的架构演进，结合 SGLang 源码解析推理引擎的实际变化。",
+    "url": "https://www.bestblogs.dev/article/62e5b41297?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / GiantPandaLLM",
+    "topic": "人工智能",
+    "date": "2026-12-30",
+    "badge": "model"
+  },
+  {
+    "title": "一个人能在多大程度上左右历史？",
+    "summary": "本文通过访谈美国历史学家戴蒙德，探讨个人在历史进程中的作用，提出“哈姆雷特测试”和“自然实验”方法，分析领导者如何把握机遇并塑造历史。",
+    "url": "https://www.bestblogs.dev/article/ff739a00a6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 三联生活周刊",
+    "topic": "生活文化",
+    "date": "2026-12-30",
+    "badge": "featured"
+  },
+  {
+    "title": "厨余垃圾处理厂走到十字路口：“垃圾生意”的四本账",
+    "summary": "厨余垃圾处理厂正站在十字路口：向左是政府按吨收费、沼气溢价不足、沼渣无处售的旧账本，向右是碳市场减排收益、航空业生物油溢价和有机肥化妆品等刚打开的新通道。",
+    "url": "https://www.bestblogs.dev/article/9d4ff30617?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 南方周末",
+    "topic": "媒体资讯",
+    "date": "2026-12-30",
+    "badge": "featured"
+  },
+  {
     "title": "复盘 Pickle：6 人团队，如何做出韩国用户量第一的 Personal AI？",
     "summary": "6 人团队创办的 Personal AI 产品 Pickle 在韩国市场迅速崛霸，靠云端虚拟机实现全场景自动化办事，最终成为韩国最活跃的 Personal Agent，甚至超越了 ChatGPT 和 Claude 的留存率。",
     "url": "https://www.bestblogs.dev/article/6d2dce7244?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
     "source": "BestBlogs / Founder Park",
     "topic": "商业科技",
+    "date": "2026-12-30",
+    "badge": "agent"
+  },
+  {
+    "title": "交易 Multi-Agent：从“会回答”到“会分工、会规划、会进化”｜得物技术",
+    "summary": "本文详解了得物技术构建的交易 Multi-Agent 系统，包括知识库、记忆、DAG 规划、自进化和评测等核心能力，以及 Data Agent 的数据获取到交付全链路，展示了从“会回答”向“会分工、会规划、会进化”演进的完整实践。",
+    "url": "https://www.bestblogs.dev/article/a2c5d8a222?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 得物技术",
+    "topic": "软件编程",
     "date": "2026-12-30",
     "badge": "agent"
   },
@@ -16,59 +70,5 @@
     "topic": "人工智能",
     "date": "2026-12-30",
     "badge": "agent"
-  },
-  {
-    "title": "把 AI Coding 用在淘宝交易研发里：我们踩过的 4 个坑",
-    "summary": "本文通过作者在淘宝交易研发中实践 AI Coding 过程，系统梳理了定位预期、工程边界、工具落地和输出监管等 5 大核心问题，揭示了 AI 不是许愿池、Skill 低效、工具疲劳、输出失衡等关键挑战，并提出了拆解工程、贴合工作流、可视化观测等务实解法。",
-    "url": "https://www.bestblogs.dev/article/1c3676192e?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 大淘宝技术",
-    "topic": "软件编程",
-    "date": "2026-12-30",
-    "badge": "tooling"
-  },
-  {
-    "title": "把百万上下文显存压到几十 MiB？HorizonKV 在 MLX 与 vLLM 上实测",
-    "summary": "本文通过实测验证 HorizonKV 在 Apple M4 Max、NVIDIA L40S 和 A40 上的性能表现，展示其在压制显存、提升解码速度方面的效果，并指出在数据中心高并发场景下的局限性。",
-    "url": "https://www.bestblogs.dev/article/8d0cecd212?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / InfoQ 中文",
-    "topic": "软件编程",
-    "date": "2026-12-30",
-    "badge": "model"
-  },
-  {
-    "title": "一文讲透 Agent 成本优化：输出砍掉 44%，账单为何几乎没动？",
-    "summary": "本文系统梳理了 Agent 成本优化的四个维度（模型输入、调用次数、输出与计费），分析了 RAG、提示词压缩、语义缓存、模型路由等方法及其在 Agent 场景中的应用，以及社区工具和实际使用的策略。",
-    "url": "https://www.bestblogs.dev/article/58bc4dbcd8?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 腾讯云开发者",
-    "topic": "软件编程",
-    "date": "2026-12-30",
-    "badge": "agent"
-  },
-  {
-    "title": "Mem0 2026 AI 记忆报告：七大厂交卷后，还卡在哪三件事？",
-    "summary": "本文系统梳理了 2026 年 AI 记忆技术的全景发展，分析了七大厂商在 Agent 记忆落地中的实践、挑战及核心难点，聚焦存什么、保鲜、防投毒三大关键问题。",
-    "url": "https://www.bestblogs.dev/article/171ede0a70?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 小互 · AI 解读站",
-    "topic": "人工智能",
-    "date": "2026-12-30",
-    "badge": "agent"
-  },
-  {
-    "title": "Jina AI 创业复盘：AI 团队的 Scaling Law 是什么",
-    "summary": "创始人肖涵复盘 Jina AI 为何砍掉已有收入的应用，将团队从 60 多人缩到 30 多人并押注搜索模型，以及做到 200 万美元 ARR、被 Elastic 收购后，仍未解决的团队扩张难题。",
-    "url": "https://www.bestblogs.dev/article/4764c419a9?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 品玩 · 实时要闻",
-    "topic": "商业科技",
-    "date": "2026-12-29",
-    "badge": "model"
-  },
-  {
-    "title": "AI Coding 全生命周期的企业级 FDE 工程实践",
-    "summary": "一支两人团队用规格驱动开发交付 IPO 合规对标平台，把需求评审、变更追溯和分层验证写进 AI 编程流程，正式联调前发现了 13 个接口问题。",
-    "url": "https://www.bestblogs.dev/article/1aad943285?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / github.com",
-    "topic": "人工智能",
-    "date": "2026-12-29",
-    "badge": "tooling"
   }
 ]
