@@ -1,74 +1,74 @@
 [
   {
-    "title": "AI 没有护城河？",
-    "summary": "本文从进入门槛、护城河薄弱、溢价稀释、RSI 突破三个维度分析，指出基础模型层的高进入门槛不等于丰厚回报，2027 年是否迎来新拐点取决于技术代差、效率资本耐力及递归自我改进能否跨越临界点。",
-    "url": "https://www.bestblogs.dev/article/10c6543985?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 腾讯研究院",
-    "topic": "人工智能",
-    "date": "2026-12-31",
-    "badge": "model"
+    "title": "万字长文复盘：一周时间增长百万的网站是如何裂变起来的 | Dots to Line",
+    "summary": "文章通过年度回顾功能实现了从零到百万独立访客的裂变路径，系统分析了 K 值机制、六大关键设计及 AI Agent 运营策略，为增长实践提供可复用的方法论。",
+    "url": "https://www.bestblogs.dev/article/65288cdf18?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / benx.ai",
+    "topic": "商业科技",
+    "date": "2027-01-01",
+    "badge": "agent"
   },
   {
-    "title": "一盒 3.9 元的鲜奶背后，中国零售正在重写零供规则",
-    "summary": "文章分析中国零售商通过自有品牌和直供模式重构牛奶供应链，展示了山姆、胖东来等标杆模式向小规格、高自有品牌比例的转变，以及头部乳企与上游牧场的深度绑定如何塑造新零售格局。",
-    "url": "https://www.bestblogs.dev/article/35221d7b82?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 晚点LatePost",
+    "title": "清华于超：把机器人当成 GPU 来调度丨 GAIR 2026",
+    "summary": "清华于超在 GAIR 2026 提出具身智能正复刻数字世界的感知、预训练、后训练、智能体四阶段，但算力、算法、数据条件全然不同，需自建 RLinf、RLark、RPent 三层基础设施。",
+    "url": "https://www.bestblogs.dev/article/1ff87033aa?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / AI科技评论",
+    "topic": "人工智能",
+    "date": "2027-01-01",
+    "badge": "featured"
+  },
+  {
+    "title": "断返佣、堵黑市，电车八年旧账集中到期",
+    "summary": "电车八年旧账集中到期，面对维修高价与监管收紧，后市场重新分配维保订单并影响车企与保险成本。",
+    "url": "https://www.bestblogs.dev/article/f5ffa02774?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 周智宇",
+    "topic": "投资财经",
+    "date": "2027-01-01",
+    "badge": "featured"
+  },
+  {
+    "title": "生活终将追上科技的速度",
+    "summary": "技术的普及取决于价格下降和具体人员的推动，AI 和机器人虽进入家庭但仍受限于成本与效能。",
+    "url": "https://www.bestblogs.dev/article/430e202be9?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 腾讯新闻",
+    "topic": "商业科技",
+    "date": "2027-01-01",
+    "badge": "featured"
+  },
+  {
+    "title": "0.44 美元收入、0.58 美元算力：AI 潮玩的订阅账为什么难算平",
+    "summary": "本文通过 Character.AI 破产案例和行业数据，系统分析了 AI 潮玩「硬件+订阅」模式的盈利困境，揭示了软件端 7%付费率、0.44 美元人均收入与 0.58 美元算力成本之间的结构性失衡。",
+    "url": "https://www.bestblogs.dev/article/9fea8fa830?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 元茸星偶-元茸茸",
+    "topic": "商业科技",
+    "date": "2027-01-01",
+    "badge": "featured"
+  },
+  {
+    "title": "庄子的自我书写",
+    "summary": "文章通过庄子的自我书写机制，展示其从直接人物描写到间接寓言投射的双重自我书写，揭示了自我与万物的流动边界与哲学张力。",
+    "url": "https://www.bestblogs.dev/article/f3353b7919?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / gdcss.gd.gov.cn",
     "topic": "商业科技",
     "date": "2026-12-31",
     "badge": "featured"
   },
   {
-    "title": "看完 Sebastian Raschka 整理的 102 个开源大模型架构图，聊聊今年做推理引擎的一些变化",
-    "summary": "文章从 KV 显存计算、统一分配、线性前缀缓存、投机回滚和循环层拆解等角度，梳理了 2026 年开源大模型的架构演进，结合 SGLang 源码解析推理引擎的实际变化。",
-    "url": "https://www.bestblogs.dev/article/62e5b41297?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / GiantPandaLLM",
-    "topic": "人工智能",
-    "date": "2026-12-30",
-    "badge": "model"
-  },
-  {
-    "title": "一个人能在多大程度上左右历史？",
-    "summary": "本文通过访谈美国历史学家戴蒙德，探讨个人在历史进程中的作用，提出“哈姆雷特测试”和“自然实验”方法，分析领导者如何把握机遇并塑造历史。",
-    "url": "https://www.bestblogs.dev/article/ff739a00a6?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 三联生活周刊",
-    "topic": "生活文化",
-    "date": "2026-12-30",
-    "badge": "featured"
-  },
-  {
-    "title": "厨余垃圾处理厂走到十字路口：“垃圾生意”的四本账",
-    "summary": "厨余垃圾处理厂正站在十字路口：向左是政府按吨收费、沼气溢价不足、沼渣无处售的旧账本，向右是碳市场减排收益、航空业生物油溢价和有机肥化妆品等刚打开的新通道。",
-    "url": "https://www.bestblogs.dev/article/9d4ff30617?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "title": "探寻中国画传奇：当这些外地人上百年前来到上海",
+    "summary": "「海上观潮」以百余件作品重审海派：它并非上海本地画派，而是移民、市场、出版与教育共同形塑的开放体系，中国画的现代转型也非线性进步。",
+    "url": "https://www.bestblogs.dev/article/ca5cfd60f4?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
     "source": "BestBlogs / 南方周末",
-    "topic": "媒体资讯",
-    "date": "2026-12-30",
+    "topic": "生活文化",
+    "date": "2026-12-31",
     "badge": "featured"
   },
   {
-    "title": "复盘 Pickle：6 人团队，如何做出韩国用户量第一的 Personal AI？",
-    "summary": "6 人团队创办的 Personal AI 产品 Pickle 在韩国市场迅速崛霸，靠云端虚拟机实现全场景自动化办事，最终成为韩国最活跃的 Personal Agent，甚至超越了 ChatGPT 和 Claude 的留存率。",
-    "url": "https://www.bestblogs.dev/article/6d2dce7244?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / Founder Park",
+    "title": "2026 年 AI 游戏投资复盘｜游戏会活下来， 做游戏的公司呢？",
+    "summary": "2026 年 AI 降低游戏制作门槛，但投资重心转向平台与工具，游戏公司面临融资与盈利挑战。",
+    "url": "https://www.bestblogs.dev/article/933ebfdf38?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
+    "source": "BestBlogs / 白鲸出海",
     "topic": "商业科技",
-    "date": "2026-12-30",
-    "badge": "agent"
-  },
-  {
-    "title": "交易 Multi-Agent：从“会回答”到“会分工、会规划、会进化”｜得物技术",
-    "summary": "本文详解了得物技术构建的交易 Multi-Agent 系统，包括知识库、记忆、DAG 规划、自进化和评测等核心能力，以及 Data Agent 的数据获取到交付全链路，展示了从“会回答”向“会分工、会规划、会进化”演进的完整实践。",
-    "url": "https://www.bestblogs.dev/article/a2c5d8a222?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 得物技术",
-    "topic": "软件编程",
-    "date": "2026-12-30",
-    "badge": "agent"
-  },
-  {
-    "title": "从黑盒到可观测：DataWorks DataAgent 的可观测能力建设",
-    "summary": "本文介绍 DataWorks DataAgent 如何基于 OpenTelemetry 构建可观测能力，通过 trace、log、metric 三类信号拆解复杂的 AI Agent 运行链路，实现慢请求定位、跨系统责任对齐和成本归因。",
-    "url": "https://www.bestblogs.dev/article/08cb2b4414?utm_source=rss&utm_medium=feed&utm_campaign=resources&entry=rss_article_item",
-    "source": "BestBlogs / 阿里技术",
-    "topic": "人工智能",
-    "date": "2026-12-30",
-    "badge": "agent"
+    "date": "2026-12-31",
+    "badge": "tooling"
   }
 ]
